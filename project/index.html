@@ -1,0 +1,1700 @@
+<!doctype html>
+<html lang="nl" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NIGHTSHIFT Festival</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body
+    id="top"
+    class="overflow-x-clip bg-[#0C0D0C] font-['Space'] text-[#F3F3ED] antialiased min-[1500px]:bg-[#E8E8E3] min-[1500px]:bg-[radial-gradient(#CBCBC5_1px,transparent_1.5px)] min-[1500px]:bg-size-[0.83vw_0.83vw]"
+  >
+    <!-- Paginakader: vanaf 1500 px staat links de uitleg uit de ontwerpdemo -->
+    <div
+      class="relative bg-[#0C0D0C] @container min-[1500px]:mt-10 min-[1500px]:mr-[4.2vw] min-[1500px]:ml-[22.9vw] min-[1500px]:shadow-[0_0_40px_rgba(0,0,0,0.25)]"
+    >
+      <p
+        class="absolute inset-x-0 -top-7 hidden justify-between font-['IBM'] text-[0.85vw] leading-none tracking-[0.08em] text-[#111211] uppercase min-[1500px]:flex"
+      >
+        <span>● Desktop</span><span>1440 px</span>
+      </p>
+
+      <!-- 01 Navigatie -->
+      <header class="px-5 md:px-10 lg:px-[5cqw]">
+        <nav
+          aria-label="Hoofdnavigatie"
+          class="flex h-[67px] items-center justify-between border-b border-[#F3F3ED]/25 md:h-[78px] lg:h-[85px]"
+        >
+          <a
+            href="#top"
+            class="flex shrink-0 items-center gap-2 font-['Anton'] text-[19px] leading-none tracking-[-0.02em] uppercase md:gap-2.5 md:text-2xl"
+          >
+            <img
+              src="./assets/icons/mark.svg"
+              alt=""
+              class="h-[17px] w-[21px] md:h-[23px] md:w-[27px]"
+            />
+            Nightshift
+          </a>
+
+          <ul
+            class="flex gap-2.5 font-['IBM'] text-[10px] tracking-[0.04em] whitespace-nowrap uppercase min-[390px]:gap-4 md:gap-9 md:text-[13px]"
+          >
+            <li>
+              <a href="#line-up" class="transition-colors hover:text-[#CEFF30]"
+                >Line-up</a
+              >
+            </li>
+            <li>
+              <a
+                href="#timetable"
+                class="transition-colors hover:text-[#CEFF30]"
+                >Timetable</a
+              >
+            </li>
+            <li class="hidden md:block">
+              <a href="#info" class="transition-colors hover:text-[#CEFF30]"
+                >Info</a
+              >
+            </li>
+          </ul>
+
+          <a
+            href="#tickets"
+            class="flex h-[30px] shrink-0 items-center gap-4 border border-[#CEFF30] px-2 font-['IBM'] text-[10px] tracking-[0.04em] text-[#CEFF30] uppercase transition-colors hover:bg-[#CEFF30] hover:text-black md:h-[41px] md:px-5 md:text-[13px]"
+          >
+            Tickets
+            <span
+              aria-hidden="true"
+              class="hidden text-base leading-none md:inline"
+              >↗</span
+            >
+          </a>
+        </nav>
+      </header>
+
+      <main>
+        <!-- 01 Openingsbeeld -->
+        <section aria-labelledby="hero-titel" class="relative">
+          <aside
+            aria-label="Uitleg bij Hero"
+            class="absolute top-0 right-[calc(100%+2vw)] hidden h-full w-[20.9vw] bg-[#E8E8E3] text-[#111211] min-[1500px]:block min-[1500px]:-top-[125px] min-[1500px]:h-[calc(100%+125px)]"
+          >
+            <div
+              class="sticky top-0 flex h-full max-h-screen flex-col px-[2vw] pt-[2.2vw] pb-[1.6vw]"
+            >
+              <p
+                class="flex items-center gap-[0.6vw] font-['Anton'] text-[2vw] leading-none tracking-[-0.02em] uppercase"
+              >
+                <img
+                  src="./assets/icons/mark.svg"
+                  alt=""
+                  class="h-[1.7vw] w-[2.1vw] brightness-0"
+                />Nightshift
+              </p>
+              <p
+                class="mt-[8vw] self-start bg-[#CEFF30] px-[0.6vw] py-[0.35vw] font-['IBM'] text-[0.85vw] leading-none"
+              >
+                01 / 05
+              </p>
+              <p
+                class="mt-[1.5vw] font-['Anton'] text-[3.9vw] leading-none tracking-[-0.02em] uppercase"
+              >
+                Hero
+              </p>
+              <p
+                class="mt-[1.8vw] max-w-[16.5vw] text-[1.2vw] leading-[1.4] font-medium"
+              >
+                De dj staat vóór de titel. De ronde ticketknop valt over de
+                schuine strook.
+              </p>
+              <p
+                class="mt-auto font-['IBM'] text-[0.75vw] leading-none tracking-[0.08em] uppercase"
+              >
+                Desktop
+              </p>
+              <p aria-hidden="true" class="mt-[1.2vw] flex gap-[0.4vw]">
+                <span class="h-[3px] w-[2.7vw] bg-[#111211]"></span
+                ><span class="h-[3px] w-[2.7vw] bg-[#111211]/15"></span
+                ><span class="h-[3px] w-[2.7vw] bg-[#111211]/15"></span
+                ><span class="h-[3px] w-[2.7vw] bg-[#111211]/15"></span
+                ><span class="h-[3px] w-[2.7vw] bg-[#111211]/15"></span>
+              </p>
+            </div>
+          </aside>
+          <div
+            class="relative h-[640px] overflow-hidden bg-radial-[at_72%_45%] from-[#2A2B29] to-[#0C0D0C] to-60% md:h-[71cqw] lg:h-[60cqw]"
+          >
+            <p
+              class="absolute top-[26px] left-5 flex items-center gap-2 font-['IBM'] text-[10px] leading-none tracking-[0.06em] uppercase md:top-[5.2cqw] md:left-[7.8cqw] md:gap-[1.3cqw] md:text-[9px] lg:top-[3.3cqw] lg:left-[8cqw] lg:gap-2.5 lg:text-sm lg:tracking-[0.03em]"
+            >
+              <span class="size-1.5 rounded-full bg-[#CEFF30] lg:size-2"></span>
+              Electronic music festival
+            </p>
+            <p
+              class="absolute top-[5.2cqw] right-10 hidden font-['IBM'] text-[9px] leading-none text-[#CEFF30] uppercase md:block md:text-[11px] lg:top-[3.4cqw] lg:right-[5cqw]"
+            >
+              [ Vol. 01 ]
+            </p>
+
+            <p
+              class="absolute top-[30.5cqw] left-[3.9cqw] hidden -translate-x-1/2 -translate-y-1/2 rotate-180 font-['IBM'] text-[8px] leading-none tracking-[0.3em] whitespace-nowrap text-[#F3F3ED]/60 uppercase [writing-mode:vertical-rl] md:block lg:top-[25.5cqw] lg:left-[3.8cqw] lg:text-xs lg:tracking-[0.3em]"
+            >
+              51°03′ N &nbsp; / &nbsp; 03°43′ E &nbsp; • &nbsp; Gent, BE
+            </p>
+
+            <div
+              class="absolute top-[290px] -right-[31px] size-[300px] rounded-full bg-[#CEFF30] md:top-[6.25cqw] md:right-auto md:left-[47.2cqw] md:size-[50.65cqw] lg:top-[4.55cqw] lg:left-[51.1cqw] lg:size-[41.9cqw]"
+            ></div>
+
+            <h1
+              id="hero-titel"
+              class="absolute top-[54px] left-[19px] font-['Anton'] text-[130px] leading-[0.93] tracking-[-0.035em] uppercase md:top-[9.6cqw] md:left-[7.8cqw] md:text-[22cqw] lg:top-[7.78cqw] lg:left-[7.85cqw] lg:text-[18.75cqw]"
+            >
+              <span class="block">Night</span>
+              <span class="block text-[#CEFF30]">Shift</span>
+            </h1>
+
+            <img
+              src="./assets/hero.png"
+              alt="Dj met koptelefoon en zonnebril"
+              class="absolute top-[253px] -right-[15px] h-[341px] w-[348px] max-w-none object-cover object-top md:top-[2.34cqw] md:right-auto md:left-[38cqw] md:h-[61.85cqw] md:w-[60.9cqw] lg:-top-[0.42cqw] lg:left-[38.6cqw] lg:h-[53.7cqw] lg:w-[53.3cqw]"
+            />
+
+            <p
+              class="absolute top-[469px] left-5 bg-[#0C0D0C] px-[11px] pt-[7px] pb-[11px] md:top-[52.2cqw] md:left-[7.8cqw] md:bg-transparent md:p-0 lg:top-[44cqw] lg:left-[7.95cqw]"
+            >
+              <time
+                datetime="2027-03-20"
+                class="block font-['Anton'] text-[34px] leading-none tracking-[-0.015em] md:text-[4.4cqw] lg:text-[3.33cqw]"
+                >20.03.2027</time
+              >
+              <span
+                class="mt-[11px] block font-['IBM'] text-[11px] leading-none tracking-[0.06em] uppercase md:mt-[1.6cqw] lg:mt-[1.25cqw] lg:text-[15px]"
+                >De Loods / Gent, BE</span
+              >
+            </p>
+
+            <ul
+              class="absolute top-[576px] -left-[8%] flex h-[38px] w-[116%] -rotate-3 items-center gap-5 bg-[#CEFF30] pl-[41px] font-['Anton'] text-[19px] *:shrink-0 leading-none whitespace-nowrap text-black uppercase md:top-[62.8cqw] md:h-[4.56cqw] md:-rotate-[2.5deg] md:gap-[2.7cqw] md:pl-[4.3cqw] md:text-[2.6cqw] lg:top-[51.7cqw] lg:h-[4.65cqw] lg:gap-[2.78cqw] lg:pl-[3.33cqw] lg:text-[2.7cqw]"
+            >
+              <li>Techno</li>
+              <li aria-hidden="true">
+                <img
+                  src="./assets/icons/star.svg"
+                  alt=""
+                  class="size-5 md:size-[2.1cqw]"
+                />
+              </li>
+              <li>House</li>
+              <li aria-hidden="true">
+                <img
+                  src="./assets/icons/star.svg"
+                  alt=""
+                  class="size-5 md:size-[2.1cqw]"
+                />
+              </li>
+              <li>Electro</li>
+              <li aria-hidden="true">
+                <img
+                  src="./assets/icons/star.svg"
+                  alt=""
+                  class="size-5 md:size-[2.1cqw]"
+                />
+              </li>
+              <li>Trance</li>
+              <li aria-hidden="true">
+                <img
+                  src="./assets/icons/star.svg"
+                  alt=""
+                  class="size-5 md:size-[2.1cqw]"
+                />
+              </li>
+              <li aria-hidden="true">Techno</li>
+              <li aria-hidden="true">
+                <img
+                  src="./assets/icons/star.svg"
+                  alt=""
+                  class="size-5 md:size-[2.1cqw]"
+                />
+              </li>
+              <li aria-hidden="true">House</li>
+              <li aria-hidden="true">
+                <img
+                  src="./assets/icons/star.svg"
+                  alt=""
+                  class="size-5 md:size-[2.1cqw]"
+                />
+              </li>
+              <li aria-hidden="true">Electro</li>
+              <li aria-hidden="true">
+                <img
+                  src="./assets/icons/star.svg"
+                  alt=""
+                  class="size-5 md:size-[2.1cqw]"
+                />
+              </li>
+              <li aria-hidden="true">Trance</li>
+              <li aria-hidden="true">
+                <img
+                  src="./assets/icons/star.svg"
+                  alt=""
+                  class="size-5 md:size-[2.1cqw]"
+                />
+              </li>
+              <li aria-hidden="true">Techno</li>
+              <li aria-hidden="true">
+                <img
+                  src="./assets/icons/star.svg"
+                  alt=""
+                  class="size-5 md:size-[2.1cqw]"
+                />
+              </li>
+              <li aria-hidden="true">House</li>
+              <li aria-hidden="true">
+                <img
+                  src="./assets/icons/star.svg"
+                  alt=""
+                  class="size-5 md:size-[2.1cqw]"
+                />
+              </li>
+              <li aria-hidden="true">Electro</li>
+              <li aria-hidden="true">
+                <img
+                  src="./assets/icons/star.svg"
+                  alt=""
+                  class="size-5 md:size-[2.1cqw]"
+                />
+              </li>
+              <li aria-hidden="true">Trance</li>
+              <li aria-hidden="true">
+                <img
+                  src="./assets/icons/star.svg"
+                  alt=""
+                  class="size-5 md:size-[2.1cqw]"
+                />
+              </li>
+            </ul>
+
+            <a
+              href="#tickets"
+              class="absolute top-[487px] right-2.5 flex size-[112px] -rotate-12 flex-col items-center justify-center gap-1 rounded-full bg-[#CEFF30] font-['Anton'] text-[22px] leading-none text-black uppercase outline-2 outline-black transition-transform duration-300 hover:scale-105 hover:rotate-0 md:top-[51.6cqw] md:right-auto md:left-[79.4cqw] md:size-[14.7cqw] md:gap-[0.6cqw] md:text-[2.9cqw] lg:top-[42.2cqw] lg:left-[81cqw] lg:size-[12.8cqw] lg:text-[2.5cqw]"
+            >
+              <img
+                src="./assets/icons/up-right.svg"
+                alt=""
+                class="size-8 rotate-12 md:size-[4.2cqw] lg:size-[3.7cqw]"
+              />
+              Tickets
+            </a>
+          </div>
+        </section>
+
+        <!-- 02 Line-up -->
+        <section
+          id="line-up"
+          aria-labelledby="line-up-titel"
+          class="relative px-5 pt-12 pb-16 md:px-10 md:pt-[48px] md:pb-[66px] lg:px-[5cqw] lg:pt-[77px] lg:pb-[115px]"
+        >
+          <aside
+            aria-label="Uitleg bij Line-up"
+            class="absolute top-0 right-[calc(100%+2vw)] hidden h-full w-[20.9vw] bg-[#E8E8E3] text-[#111211] min-[1500px]:block"
+          >
+            <div
+              class="sticky top-0 flex h-full max-h-screen flex-col px-[2vw] pt-[2.2vw] pb-[1.6vw]"
+            >
+              <p
+                class="flex items-center gap-[0.6vw] font-['Anton'] text-[2vw] leading-none tracking-[-0.02em] uppercase"
+              >
+                <img
+                  src="./assets/icons/mark.svg"
+                  alt=""
+                  class="h-[1.7vw] w-[2.1vw] brightness-0"
+                />Nightshift
+              </p>
+              <p
+                class="mt-[8vw] self-start bg-[#CEFF30] px-[0.6vw] py-[0.35vw] font-['IBM'] text-[0.85vw] leading-none"
+              >
+                02 / 05
+              </p>
+              <p
+                class="mt-[1.5vw] font-['Anton'] text-[3.9vw] leading-none tracking-[-0.02em] uppercase"
+              >
+                Line-up
+              </p>
+              <p
+                class="mt-[1.8vw] max-w-[16.5vw] text-[1.2vw] leading-[1.4] font-medium"
+              >
+                Beweeg de muis over een artiest. De foto zoomt in en krijgt een
+                groen accent.
+              </p>
+              <p
+                class="mt-auto font-['IBM'] text-[0.75vw] leading-none tracking-[0.08em] uppercase"
+              >
+                Desktop
+              </p>
+              <p aria-hidden="true" class="mt-[1.2vw] flex gap-[0.4vw]">
+                <span class="h-[3px] w-[2.7vw] bg-[#111211]"></span
+                ><span class="h-[3px] w-[2.7vw] bg-[#111211]"></span
+                ><span class="h-[3px] w-[2.7vw] bg-[#111211]/15"></span
+                ><span class="h-[3px] w-[2.7vw] bg-[#111211]/15"></span
+                ><span class="h-[3px] w-[2.7vw] bg-[#111211]/15"></span>
+              </p>
+            </div>
+          </aside>
+          <header class="flex items-end justify-between">
+            <div>
+              <p
+                class="font-['IBM'] text-[11px] leading-none text-[#CEFF30] md:text-[13px] lg:text-sm"
+              >
+                [ 01 / 03 ]
+              </p>
+              <h2
+                id="line-up-titel"
+                class="mt-3.5 font-['Anton'] text-[56px] leading-[0.95] tracking-[-0.035em] uppercase md:tracking-[-0.02em] md:text-[69px] lg:mt-4 lg:text-[129px]"
+              >
+                Line-up
+              </h2>
+            </div>
+            <p
+              class="pb-1.5 text-right font-['IBM'] text-[10px] leading-[1.7] tracking-[0.04em] uppercase md:text-[13px] lg:-mb-1 lg:pb-0 lg:text-sm"
+            >
+              12 artiesten<br />03 podia
+            </p>
+          </header>
+
+          <ul
+            class="mt-[25px] grid grid-cols-2 gap-2 md:mt-[37px] md:grid-cols-4 md:gap-1.5 lg:mt-[41px] lg:aspect-[1296/693] lg:grid-cols-6 lg:grid-rows-3 lg:gap-3"
+          >
+            <li class="col-span-2 md:row-span-2">
+              <figure
+                class="group relative aspect-[351/168] overflow-hidden bg-[#222321] md:aspect-[49/48] lg:aspect-auto lg:h-full"
+              >
+                <img
+                  src="./assets/artists/lyra.png"
+                  alt="Portret van LYRA"
+                  class="absolute inset-0 size-full object-cover object-[50%_37%] transition-transform duration-500 group-hover:scale-110 md:object-center"
+                />
+                <span
+                  class="absolute inset-0 bg-linear-to-t from-black/75 to-transparent to-45%"
+                ></span>
+                <span
+                  class="absolute inset-0 bg-[#CEFF30] opacity-0 mix-blend-multiply transition-opacity duration-300 group-hover:opacity-60"
+                ></span>
+                <span
+                  class="absolute top-3 right-3 grid size-6 place-items-center rounded-full bg-black/55 transition-colors group-hover:bg-[#CEFF30] lg:size-7"
+                  ><img
+                    src="./assets/icons/up-right.svg"
+                    alt=""
+                    class="size-2.5 invert transition group-hover:invert-0 lg:size-3"
+                /></span>
+                <figcaption
+                  class="absolute inset-x-3 bottom-2.5 flex items-end justify-between lg:inset-x-[18px] lg:bottom-4"
+                >
+                  <h3
+                    class="font-['Anton'] text-[41px] leading-none tracking-[-0.02em] uppercase transition-colors group-hover:text-[#CEFF30] md:text-[35px] lg:text-[5.55cqw]"
+                  >
+                    Lyra
+                  </h3>
+                  <span
+                    class="pb-1 font-['IBM'] text-[9px] leading-none md:text-[10px] lg:text-[11px]"
+                    >[BE]</span
+                  >
+                </figcaption>
+              </figure>
+            </li>
+            <li class="lg:col-span-2">
+              <figure
+                class="group relative aspect-[49/48] overflow-hidden bg-[#222321] lg:aspect-auto lg:h-full"
+              >
+                <img
+                  src="./assets/artists/kiro.png"
+                  alt="Portret van KIRO"
+                  class="absolute inset-0 size-full object-cover lg:object-[50%_31%] transition-transform duration-500 group-hover:scale-110"
+                />
+                <span
+                  class="absolute inset-0 bg-linear-to-t from-black/75 to-transparent to-45%"
+                ></span>
+                <span
+                  class="absolute inset-0 bg-[#CEFF30] opacity-0 mix-blend-multiply transition-opacity duration-300 group-hover:opacity-60"
+                ></span>
+                <span
+                  class="absolute top-3 right-3 grid size-6 place-items-center rounded-full bg-black/55 transition-colors group-hover:bg-[#CEFF30] lg:size-7"
+                  ><img
+                    src="./assets/icons/up-right.svg"
+                    alt=""
+                    class="size-2.5 invert transition group-hover:invert-0 lg:size-3"
+                /></span>
+                <figcaption
+                  class="absolute inset-x-3 bottom-2.5 flex items-end justify-between lg:inset-x-[18px] lg:bottom-4"
+                >
+                  <h3
+                    class="font-['Anton'] text-3xl leading-none whitespace-nowrap tracking-[-0.02em] uppercase transition-colors group-hover:text-[#CEFF30] md:text-[32px] lg:text-[3.05cqw]"
+                  >
+                    Kiro
+                  </h3>
+                  <span
+                    class="pb-1 font-['IBM'] text-[9px] leading-none md:text-[10px] lg:text-[11px]"
+                    >[UK]</span
+                  >
+                </figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure
+                class="group relative aspect-[49/48] overflow-hidden bg-[#222321] lg:aspect-auto lg:h-full"
+              >
+                <img
+                  src="./assets/artists/vex.png"
+                  alt="Portret van VEX"
+                  class="absolute inset-0 size-full object-cover transition-transform duration-500 group-hover:scale-110"
+                />
+                <span
+                  class="absolute inset-0 bg-linear-to-t from-black/75 to-transparent to-45%"
+                ></span>
+                <span
+                  class="absolute inset-0 bg-[#CEFF30] opacity-0 mix-blend-multiply transition-opacity duration-300 group-hover:opacity-60"
+                ></span>
+                <span
+                  class="absolute top-3 right-3 grid size-6 place-items-center rounded-full bg-black/55 transition-colors group-hover:bg-[#CEFF30] lg:size-7"
+                  ><img
+                    src="./assets/icons/up-right.svg"
+                    alt=""
+                    class="size-2.5 invert transition group-hover:invert-0 lg:size-3"
+                /></span>
+                <figcaption
+                  class="absolute inset-x-3 bottom-2.5 flex items-end justify-between lg:inset-x-[18px] lg:bottom-4"
+                >
+                  <h3
+                    class="font-['Anton'] text-3xl leading-none whitespace-nowrap tracking-[-0.02em] uppercase transition-colors group-hover:text-[#CEFF30] md:text-[32px] lg:text-[3.05cqw]"
+                  >
+                    Vex
+                  </h3>
+                  <span
+                    class="pb-1 font-['IBM'] text-[9px] leading-none md:text-[10px] lg:text-[11px]"
+                    >[JP]</span
+                  >
+                </figcaption>
+              </figure>
+            </li>
+            <li
+              class="col-start-1 row-start-2 md:col-start-auto md:row-start-auto lg:row-span-2"
+            >
+              <figure
+                class="group relative aspect-[49/48] overflow-hidden bg-[#222321] lg:aspect-auto lg:h-full"
+              >
+                <img
+                  src="./assets/artists/nora-v.png"
+                  alt="Portret van NORA V"
+                  class="absolute inset-0 size-full object-cover lg:object-[47%_50%] transition-transform duration-500 group-hover:scale-110"
+                />
+                <span
+                  class="absolute inset-0 bg-linear-to-t from-black/75 to-transparent to-45%"
+                ></span>
+                <span
+                  class="absolute inset-0 bg-[#CEFF30] opacity-0 mix-blend-multiply transition-opacity duration-300 group-hover:opacity-60"
+                ></span>
+                <span
+                  class="absolute top-3 right-3 grid size-6 place-items-center rounded-full bg-black/55 transition-colors group-hover:bg-[#CEFF30] lg:size-7"
+                  ><img
+                    src="./assets/icons/up-right.svg"
+                    alt=""
+                    class="size-2.5 invert transition group-hover:invert-0 lg:size-3"
+                /></span>
+                <figcaption
+                  class="absolute inset-x-3 bottom-2.5 flex items-end justify-between lg:inset-x-[18px] lg:bottom-4"
+                >
+                  <h3
+                    class="font-['Anton'] text-3xl leading-none whitespace-nowrap tracking-[-0.02em] uppercase transition-colors group-hover:text-[#CEFF30] md:text-[32px] lg:text-[3.05cqw]"
+                  >
+                    Nora V
+                  </h3>
+                  <span
+                    class="pb-1 font-['IBM'] text-[9px] leading-none md:text-[10px] lg:text-[11px]"
+                    >[DE]</span
+                  >
+                </figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure
+                class="group relative aspect-[49/48] overflow-hidden bg-[#222321] lg:aspect-auto lg:h-full"
+              >
+                <img
+                  src="./assets/artists/sol.png"
+                  alt="Portret van SØL"
+                  class="absolute inset-0 size-full object-cover transition-transform duration-500 group-hover:scale-110"
+                />
+                <span
+                  class="absolute inset-0 bg-linear-to-t from-black/75 to-transparent to-45%"
+                ></span>
+                <span
+                  class="absolute inset-0 bg-[#CEFF30] opacity-0 mix-blend-multiply transition-opacity duration-300 group-hover:opacity-60"
+                ></span>
+                <span
+                  class="absolute top-3 right-3 grid size-6 place-items-center rounded-full bg-black/55 transition-colors group-hover:bg-[#CEFF30] lg:size-7"
+                  ><img
+                    src="./assets/icons/up-right.svg"
+                    alt=""
+                    class="size-2.5 invert transition group-hover:invert-0 lg:size-3"
+                /></span>
+                <figcaption
+                  class="absolute inset-x-3 bottom-2.5 flex items-end justify-between lg:inset-x-[18px] lg:bottom-4"
+                >
+                  <h3
+                    class="font-['Anton'] text-3xl leading-none whitespace-nowrap tracking-[-0.02em] uppercase transition-colors group-hover:text-[#CEFF30] md:text-[32px] lg:text-[3.05cqw]"
+                  >
+                    Søl
+                  </h3>
+                  <span
+                    class="pb-1 font-['IBM'] text-[9px] leading-none md:text-[10px] lg:text-[11px]"
+                    >[DK]</span
+                  >
+                </figcaption>
+              </figure>
+            </li>
+            <li class="col-span-2 md:col-span-1">
+              <figure
+                class="group relative aspect-[351/168] overflow-hidden bg-[#222321] md:aspect-[49/48] lg:aspect-auto lg:h-full"
+              >
+                <img
+                  src="./assets/artists/zena.png"
+                  alt="Portret van ZENA"
+                  class="absolute inset-0 size-full object-cover object-[50%_30%] transition-transform duration-500 group-hover:scale-110 md:object-center"
+                />
+                <span
+                  class="absolute inset-0 bg-linear-to-t from-black/75 to-transparent to-45%"
+                ></span>
+                <span
+                  class="absolute inset-0 bg-[#CEFF30] opacity-0 mix-blend-multiply transition-opacity duration-300 group-hover:opacity-60"
+                ></span>
+                <span
+                  class="absolute top-3 right-3 grid size-6 place-items-center rounded-full bg-black/55 transition-colors group-hover:bg-[#CEFF30] lg:size-7"
+                  ><img
+                    src="./assets/icons/up-right.svg"
+                    alt=""
+                    class="size-2.5 invert transition group-hover:invert-0 lg:size-3"
+                /></span>
+                <figcaption
+                  class="absolute inset-x-3 bottom-2.5 flex items-end justify-between lg:inset-x-[18px] lg:bottom-4"
+                >
+                  <h3
+                    class="font-['Anton'] text-3xl leading-none whitespace-nowrap tracking-[-0.02em] uppercase transition-colors group-hover:text-[#CEFF30] md:text-[32px] lg:text-[3.05cqw]"
+                  >
+                    Zena
+                  </h3>
+                  <span
+                    class="pb-1 font-['IBM'] text-[9px] leading-none md:text-[10px] lg:text-[11px]"
+                    >[FR]</span
+                  >
+                </figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure
+                class="group relative aspect-[49/48] overflow-hidden bg-[#222321] lg:aspect-auto lg:h-full"
+              >
+                <img
+                  src="./assets/artists/aero.png"
+                  alt="Portret van AERO"
+                  class="absolute inset-0 size-full object-cover transition-transform duration-500 group-hover:scale-110"
+                />
+                <span
+                  class="absolute inset-0 bg-linear-to-t from-black/75 to-transparent to-45%"
+                ></span>
+                <span
+                  class="absolute inset-0 bg-[#CEFF30] opacity-0 mix-blend-multiply transition-opacity duration-300 group-hover:opacity-60"
+                ></span>
+                <span
+                  class="absolute top-3 right-3 grid size-6 place-items-center rounded-full bg-black/55 transition-colors group-hover:bg-[#CEFF30] lg:size-7"
+                  ><img
+                    src="./assets/icons/up-right.svg"
+                    alt=""
+                    class="size-2.5 invert transition group-hover:invert-0 lg:size-3"
+                /></span>
+                <figcaption
+                  class="absolute inset-x-3 bottom-2.5 flex items-end justify-between lg:inset-x-[18px] lg:bottom-4"
+                >
+                  <h3
+                    class="font-['Anton'] text-3xl leading-none whitespace-nowrap tracking-[-0.02em] uppercase transition-colors group-hover:text-[#CEFF30] md:text-[32px] lg:text-[3.05cqw]"
+                  >
+                    Aero
+                  </h3>
+                  <span
+                    class="pb-1 font-['IBM'] text-[9px] leading-none md:text-[10px] lg:text-[11px]"
+                    >[IT]</span
+                  >
+                </figcaption>
+              </figure>
+            </li>
+            <li class="md:col-span-2 lg:col-span-1">
+              <figure
+                class="group relative aspect-[49/48] overflow-hidden bg-[#222321] md:aspect-auto md:h-full"
+              >
+                <img
+                  src="./assets/artists/mika.png"
+                  alt="Portret van MIKA"
+                  class="absolute inset-0 size-full object-cover transition-transform duration-500 group-hover:scale-110 md:object-[50%_30%] lg:object-center"
+                />
+                <span
+                  class="absolute inset-0 bg-linear-to-t from-black/75 to-transparent to-45%"
+                ></span>
+                <span
+                  class="absolute inset-0 bg-[#CEFF30] opacity-0 mix-blend-multiply transition-opacity duration-300 group-hover:opacity-60"
+                ></span>
+                <span
+                  class="absolute top-3 right-3 grid size-6 place-items-center rounded-full bg-black/55 transition-colors group-hover:bg-[#CEFF30] lg:size-7"
+                  ><img
+                    src="./assets/icons/up-right.svg"
+                    alt=""
+                    class="size-2.5 invert transition group-hover:invert-0 lg:size-3"
+                /></span>
+                <figcaption
+                  class="absolute inset-x-3 bottom-2.5 flex items-end justify-between lg:inset-x-[18px] lg:bottom-4"
+                >
+                  <h3
+                    class="font-['Anton'] text-3xl leading-none whitespace-nowrap tracking-[-0.02em] uppercase transition-colors group-hover:text-[#CEFF30] md:text-[32px] lg:text-[3.05cqw]"
+                  >
+                    Mika
+                  </h3>
+                  <span
+                    class="pb-1 font-['IBM'] text-[9px] leading-none md:text-[10px] lg:text-[11px]"
+                    >[NL]</span
+                  >
+                </figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure
+                class="group relative aspect-[49/48] overflow-hidden bg-[#222321] lg:aspect-auto lg:h-full"
+              >
+                <img
+                  src="./assets/artists/kobe.png"
+                  alt="Portret van KOBE"
+                  class="absolute inset-0 size-full object-cover transition-transform duration-500 group-hover:scale-110"
+                />
+                <span
+                  class="absolute inset-0 bg-linear-to-t from-black/75 to-transparent to-45%"
+                ></span>
+                <span
+                  class="absolute inset-0 bg-[#CEFF30] opacity-0 mix-blend-multiply transition-opacity duration-300 group-hover:opacity-60"
+                ></span>
+                <span
+                  class="absolute top-3 right-3 grid size-6 place-items-center rounded-full bg-black/55 transition-colors group-hover:bg-[#CEFF30] lg:size-7"
+                  ><img
+                    src="./assets/icons/up-right.svg"
+                    alt=""
+                    class="size-2.5 invert transition group-hover:invert-0 lg:size-3"
+                /></span>
+                <figcaption
+                  class="absolute inset-x-3 bottom-2.5 flex items-end justify-between lg:inset-x-[18px] lg:bottom-4"
+                >
+                  <h3
+                    class="font-['Anton'] text-3xl leading-none whitespace-nowrap tracking-[-0.02em] uppercase transition-colors group-hover:text-[#CEFF30] md:text-[32px] lg:text-[3.05cqw]"
+                  >
+                    Kobe
+                  </h3>
+                  <span
+                    class="pb-1 font-['IBM'] text-[9px] leading-none md:text-[10px] lg:text-[11px]"
+                    >[US]</span
+                  >
+                </figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure
+                class="group relative aspect-[49/48] overflow-hidden bg-[#222321] lg:aspect-auto lg:h-full"
+              >
+                <img
+                  src="./assets/artists/sira.png"
+                  alt="Portret van SIRA"
+                  class="absolute inset-0 size-full object-cover transition-transform duration-500 group-hover:scale-110"
+                />
+                <span
+                  class="absolute inset-0 bg-linear-to-t from-black/75 to-transparent to-45%"
+                ></span>
+                <span
+                  class="absolute inset-0 bg-[#CEFF30] opacity-0 mix-blend-multiply transition-opacity duration-300 group-hover:opacity-60"
+                ></span>
+                <span
+                  class="absolute top-3 right-3 grid size-6 place-items-center rounded-full bg-black/55 transition-colors group-hover:bg-[#CEFF30] lg:size-7"
+                  ><img
+                    src="./assets/icons/up-right.svg"
+                    alt=""
+                    class="size-2.5 invert transition group-hover:invert-0 lg:size-3"
+                /></span>
+                <figcaption
+                  class="absolute inset-x-3 bottom-2.5 flex items-end justify-between lg:inset-x-[18px] lg:bottom-4"
+                >
+                  <h3
+                    class="font-['Anton'] text-3xl leading-none whitespace-nowrap tracking-[-0.02em] uppercase transition-colors group-hover:text-[#CEFF30] md:text-[32px] lg:text-[3.05cqw]"
+                  >
+                    Sira
+                  </h3>
+                  <span
+                    class="pb-1 font-['IBM'] text-[9px] leading-none md:text-[10px] lg:text-[11px]"
+                    >[ES]</span
+                  >
+                </figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure
+                class="group relative aspect-[49/48] overflow-hidden bg-[#222321] lg:aspect-auto lg:h-full"
+              >
+                <img
+                  src="./assets/artists/rune.png"
+                  alt="Portret van RUNE"
+                  class="absolute inset-0 size-full object-cover transition-transform duration-500 group-hover:scale-110"
+                />
+                <span
+                  class="absolute inset-0 bg-linear-to-t from-black/75 to-transparent to-45%"
+                ></span>
+                <span
+                  class="absolute inset-0 bg-[#CEFF30] opacity-0 mix-blend-multiply transition-opacity duration-300 group-hover:opacity-60"
+                ></span>
+                <span
+                  class="absolute top-3 right-3 grid size-6 place-items-center rounded-full bg-black/55 transition-colors group-hover:bg-[#CEFF30] lg:size-7"
+                  ><img
+                    src="./assets/icons/up-right.svg"
+                    alt=""
+                    class="size-2.5 invert transition group-hover:invert-0 lg:size-3"
+                /></span>
+                <figcaption
+                  class="absolute inset-x-3 bottom-2.5 flex items-end justify-between lg:inset-x-[18px] lg:bottom-4"
+                >
+                  <h3
+                    class="font-['Anton'] text-3xl leading-none whitespace-nowrap tracking-[-0.02em] uppercase transition-colors group-hover:text-[#CEFF30] md:text-[32px] lg:text-[3.05cqw]"
+                  >
+                    Rune
+                  </h3>
+                  <span
+                    class="pb-1 font-['IBM'] text-[9px] leading-none md:text-[10px] lg:text-[11px]"
+                    >[BE]</span
+                  >
+                </figcaption>
+              </figure>
+            </li>
+            <li class="lg:col-span-2">
+              <figure
+                class="group relative aspect-[49/48] overflow-hidden bg-[#222321] lg:aspect-auto lg:h-full"
+              >
+                <img
+                  src="./assets/artists/echo.png"
+                  alt="Portret van ECHO"
+                  class="absolute inset-0 size-full object-cover lg:object-[50%_29%] transition-transform duration-500 group-hover:scale-110"
+                />
+                <span
+                  class="absolute inset-0 bg-linear-to-t from-black/75 to-transparent to-45%"
+                ></span>
+                <span
+                  class="absolute inset-0 bg-[#CEFF30] opacity-0 mix-blend-multiply transition-opacity duration-300 group-hover:opacity-60"
+                ></span>
+                <span
+                  class="absolute top-3 right-3 grid size-6 place-items-center rounded-full bg-black/55 transition-colors group-hover:bg-[#CEFF30] lg:size-7"
+                  ><img
+                    src="./assets/icons/up-right.svg"
+                    alt=""
+                    class="size-2.5 invert transition group-hover:invert-0 lg:size-3"
+                /></span>
+                <figcaption
+                  class="absolute inset-x-3 bottom-2.5 flex items-end justify-between lg:inset-x-[18px] lg:bottom-4"
+                >
+                  <h3
+                    class="font-['Anton'] text-3xl leading-none whitespace-nowrap tracking-[-0.02em] uppercase transition-colors group-hover:text-[#CEFF30] md:text-[32px] lg:text-[3.05cqw]"
+                  >
+                    Echo
+                  </h3>
+                  <span
+                    class="pb-1 font-['IBM'] text-[9px] leading-none md:text-[10px] lg:text-[11px]"
+                    >[PL]</span
+                  >
+                </figcaption>
+              </figure>
+            </li>
+          </ul>
+        </section>
+
+        <!-- 03 Timetable -->
+        <section
+          id="timetable"
+          aria-labelledby="timetable-titel"
+          class="relative px-5 pb-16 md:px-10 md:pb-[63px] lg:px-[5cqw] lg:pb-[118px]"
+        >
+          <aside
+            aria-label="Uitleg bij Timetable"
+            class="absolute top-0 right-[calc(100%+2vw)] hidden h-full w-[20.9vw] bg-[#E8E8E3] text-[#111211] min-[1500px]:block"
+          >
+            <div
+              class="sticky top-0 flex h-full max-h-screen flex-col px-[2vw] pt-[2.2vw] pb-[1.6vw]"
+            >
+              <p
+                class="flex items-center gap-[0.6vw] font-['Anton'] text-[2vw] leading-none tracking-[-0.02em] uppercase"
+              >
+                <img
+                  src="./assets/icons/mark.svg"
+                  alt=""
+                  class="h-[1.7vw] w-[2.1vw] brightness-0"
+                />Nightshift
+              </p>
+              <p
+                class="mt-[8vw] self-start bg-[#CEFF30] px-[0.6vw] py-[0.35vw] font-['IBM'] text-[0.85vw] leading-none"
+              >
+                03 / 05
+              </p>
+              <p
+                class="mt-[1.5vw] font-['Anton'] text-[3.9vw] leading-none tracking-[-0.02em] uppercase"
+              >
+                Timetable
+              </p>
+              <p
+                class="mt-[1.8vw] max-w-[16.5vw] text-[1.2vw] leading-[1.4] font-medium"
+              >
+                Volg de rode lijn van 19:30 over alle podia. De podiumkoppen
+                blijven staan bij het scrollen.
+              </p>
+              <p
+                class="mt-auto font-['IBM'] text-[0.75vw] leading-none tracking-[0.08em] uppercase"
+              >
+                Desktop
+              </p>
+              <p aria-hidden="true" class="mt-[1.2vw] flex gap-[0.4vw]">
+                <span class="h-[3px] w-[2.7vw] bg-[#111211]"></span
+                ><span class="h-[3px] w-[2.7vw] bg-[#111211]"></span
+                ><span class="h-[3px] w-[2.7vw] bg-[#111211]"></span
+                ><span class="h-[3px] w-[2.7vw] bg-[#111211]/15"></span
+                ><span class="h-[3px] w-[2.7vw] bg-[#111211]/15"></span>
+              </p>
+            </div>
+          </aside>
+          <header
+            class="flex items-end justify-between border-t border-[#F3F3ED]/25 pt-10 md:pt-[38px] lg:pt-[62px]"
+          >
+            <div>
+              <p
+                class="font-['IBM'] text-[11px] leading-none text-[#CEFF30] md:text-[13px] lg:text-sm"
+              >
+                [ 02 / 03 ]
+              </p>
+              <h2
+                id="timetable-titel"
+                class="mt-3.5 font-['Anton'] text-[56px] leading-[0.95] tracking-[-0.035em] uppercase md:tracking-[-0.02em] md:text-[69px] lg:mt-4 lg:text-[129px]"
+              >
+                Timetable
+              </h2>
+            </div>
+            <p
+              class="pb-1.5 text-right font-['IBM'] text-[10px] leading-[1.7] tracking-[0.04em] uppercase md:text-[13px] lg:-mb-1 lg:pb-0 lg:text-sm"
+            >
+              <time datetime="2027-03-20">20.03.27</time><br />
+              18:00 – 22:00
+            </p>
+          </header>
+
+          <div
+            class="relative mt-[26px] flex flex-col gap-2 md:mt-9 md:grid md:grid-cols-[58px_repeat(3,1fr)] md:grid-rows-[67px_repeat(16,46px)] md:gap-x-2 md:gap-y-0 md:pr-1 lg:mt-10 lg:grid-cols-[84px_repeat(3,1fr)] lg:grid-rows-[84px_repeat(16,52px)]"
+          >
+            <!-- Podiumkoppen: blijven bovenaan staan tijdens het scrollen -->
+            <p
+              class="hidden bg-[#0C0D0C] font-['IBM'] text-[9px] text-[#CEFF30] uppercase md:sticky md:top-0 md:z-30 md:col-start-1 md:row-start-1 md:row-end-[-1] md:-mr-2 md:flex md:h-[59px] md:items-center md:self-start md:pt-1 lg:h-[76px] lg:pt-0 lg:text-[11px]"
+            >
+              CET
+            </p>
+            <h3
+              class="hidden border-t border-[#F3F3ED]/35 bg-[#0C0D0C] font-['Anton'] text-xl leading-none uppercase md:sticky md:top-0 md:z-30 md:col-start-2 md:row-start-1 md:row-end-[-1] md:flex md:h-[67px] md:items-center md:self-start md:pb-4 lg:h-[84px] lg:pb-3 lg:text-[34px]"
+            >
+              Mainstage
+            </h3>
+            <h3
+              class="hidden border-t border-[#F3F3ED]/35 bg-[#0C0D0C] font-['Anton'] text-xl leading-none uppercase md:sticky md:top-0 md:z-30 md:col-start-3 md:row-start-1 md:row-end-[-1] md:flex md:h-[67px] md:items-center md:self-start md:pb-4 lg:h-[84px] lg:pb-3 lg:text-[34px]"
+            >
+              Warehouse
+            </h3>
+            <h3
+              class="hidden border-t border-[#F3F3ED]/35 bg-[#0C0D0C] font-['Anton'] text-xl leading-none uppercase md:sticky md:top-0 md:z-30 md:col-start-4 md:row-start-1 md:row-end-[-1] md:flex md:h-[67px] md:items-center md:self-start md:pb-4 lg:h-[84px] lg:pb-3 lg:text-[34px]"
+            >
+              Underground
+            </h3>
+
+            <!-- Tijdas met alle tijdsloten, ook de lege -->
+            <ol
+              aria-label="Tijdas"
+              class="relative hidden border-b border-[#F3F3ED]/35 font-['IBM'] text-[9px] leading-none md:col-span-full md:row-span-16 md:row-start-2 md:-mr-1 md:grid md:grid-rows-subgrid md:text-[11px]"
+            >
+              <li class="border-t border-[#F3F3ED]/35">
+                <time
+                  class="absolute -translate-y-1/2 bg-[#0C0D0C] pr-2 font-bold"
+                  >18:00</time
+                >
+              </li>
+              <li class="border-t border-dashed border-[#F3F3ED]/15">
+                <time
+                  class="absolute -translate-y-1/2 bg-[#0C0D0C] pr-2 text-[#F3F3ED]/60"
+                  >18:15</time
+                >
+              </li>
+              <li class="border-t border-dashed border-[#F3F3ED]/15">
+                <time
+                  class="absolute -translate-y-1/2 bg-[#0C0D0C] pr-2 text-[#F3F3ED]/60"
+                  >18:30</time
+                >
+              </li>
+              <li class="border-t border-dashed border-[#F3F3ED]/15">
+                <time
+                  class="absolute -translate-y-1/2 bg-[#0C0D0C] pr-2 text-[#F3F3ED]/60"
+                  >18:45</time
+                >
+              </li>
+              <li class="border-t border-[#F3F3ED]/35">
+                <time
+                  class="absolute -translate-y-1/2 bg-[#0C0D0C] pr-2 font-bold"
+                  >19:00</time
+                >
+              </li>
+              <li class="border-t border-dashed border-[#F3F3ED]/15">
+                <time
+                  class="absolute -translate-y-1/2 bg-[#0C0D0C] pr-2 text-[#F3F3ED]/60"
+                  >19:15</time
+                >
+              </li>
+              <li class="border-t border-dashed border-[#F3F3ED]/15">
+                <time
+                  class="absolute -translate-y-1/2 bg-[#0C0D0C] pr-2 text-[#F3F3ED]/60"
+                  >19:30</time
+                >
+              </li>
+              <li class="border-t border-dashed border-[#F3F3ED]/15">
+                <time
+                  class="absolute -translate-y-1/2 bg-[#0C0D0C] pr-2 text-[#F3F3ED]/60"
+                  >19:45</time
+                >
+              </li>
+              <li class="border-t border-[#F3F3ED]/35">
+                <time
+                  class="absolute -translate-y-1/2 bg-[#0C0D0C] pr-2 font-bold"
+                  >20:00</time
+                >
+              </li>
+              <li class="border-t border-dashed border-[#F3F3ED]/15">
+                <time
+                  class="absolute -translate-y-1/2 bg-[#0C0D0C] pr-2 text-[#F3F3ED]/60"
+                  >20:15</time
+                >
+              </li>
+              <li class="border-t border-dashed border-[#F3F3ED]/15">
+                <time
+                  class="absolute -translate-y-1/2 bg-[#0C0D0C] pr-2 text-[#F3F3ED]/60"
+                  >20:30</time
+                >
+              </li>
+              <li class="border-t border-dashed border-[#F3F3ED]/15">
+                <time
+                  class="absolute -translate-y-1/2 bg-[#0C0D0C] pr-2 text-[#F3F3ED]/60"
+                  >20:45</time
+                >
+              </li>
+              <li class="border-t border-[#F3F3ED]/35">
+                <time
+                  class="absolute -translate-y-1/2 bg-[#0C0D0C] pr-2 font-bold"
+                  >21:00</time
+                >
+              </li>
+              <li class="border-t border-dashed border-[#F3F3ED]/15">
+                <time
+                  class="absolute -translate-y-1/2 bg-[#0C0D0C] pr-2 text-[#F3F3ED]/60"
+                  >21:15</time
+                >
+              </li>
+              <li class="border-t border-dashed border-[#F3F3ED]/15">
+                <time
+                  class="absolute -translate-y-1/2 bg-[#0C0D0C] pr-2 text-[#F3F3ED]/60"
+                  >21:30</time
+                >
+              </li>
+              <li class="border-t border-dashed border-[#F3F3ED]/15">
+                <time
+                  class="absolute -translate-y-1/2 bg-[#0C0D0C] pr-2 text-[#F3F3ED]/60"
+                  >21:45</time
+                >
+              </li>
+              <li class="absolute bottom-0 left-0">
+                <time
+                  class="absolute -translate-y-1/2 bg-[#0C0D0C] pr-2 font-bold"
+                  >22:00</time
+                >
+              </li>
+            </ol>
+
+            <!-- Rode lijn: staat vast op 19:30 en loopt over alle podia -->
+            <p
+              class="relative hidden h-0 border-t border-[#FF594E] font-['IBM'] text-[9px] leading-none text-black md:z-20 md:col-span-full md:row-start-8 md:-mr-1 md:block md:text-[11px]"
+            >
+              <time
+                class="absolute left-0 -translate-y-1/2 bg-[#FF594E] px-1.5 py-1.5"
+                >19:30</time
+              >
+              <span
+                class="absolute right-0 size-2 -translate-y-1/2 rounded-full bg-[#FF594E]"
+              ></span>
+            </p>
+
+            <!-- Optredens: gesorteerd op starttijd, daarna Mainstage, Warehouse, Underground -->
+            <article
+              class="relative flex h-20 flex-col justify-between bg-[#CEFF30] p-4 text-black md:z-10 md:col-start-2 md:row-span-3 md:row-start-2 md:mb-1 md:h-auto md:justify-start md:gap-2.5 md:px-2.5 md:py-3 lg:gap-3 lg:px-4 lg:py-3.5"
+            >
+              <h3
+                class="font-['Anton'] text-[26px] leading-none uppercase md:text-2xl lg:text-[40px]"
+              >
+                Kiro
+              </h3>
+              <p
+                class="font-['IBM'] text-xs leading-none md:text-[11px] lg:text-sm"
+              >
+                <time datetime="18:00">18:00</time> –
+                <time datetime="18:45">18:45</time>
+              </p>
+              <p
+                class="absolute top-4 right-3 font-['IBM'] text-[9px] leading-none tracking-[0.06em] uppercase md:sr-only"
+              >
+                Mainstage
+              </p>
+            </article>
+            <article
+              class="relative flex h-20 flex-col justify-between bg-[#F3F3ED] p-4 text-black md:z-10 md:col-start-3 md:row-span-2 md:row-start-2 md:mb-1 md:h-auto md:justify-start md:gap-2.5 md:px-2.5 md:py-3 lg:gap-3 lg:px-4 lg:py-3.5"
+            >
+              <h3
+                class="font-['Anton'] text-[26px] leading-none uppercase md:text-2xl lg:text-[40px]"
+              >
+                Søl
+              </h3>
+              <p
+                class="font-['IBM'] text-xs leading-none md:text-[11px] lg:text-sm"
+              >
+                <time datetime="18:00">18:00</time> –
+                <time datetime="18:30">18:30</time>
+              </p>
+              <p
+                class="absolute top-4 right-3 font-['IBM'] text-[9px] leading-none tracking-[0.06em] uppercase md:sr-only"
+              >
+                Warehouse
+              </p>
+            </article>
+            <article
+              class="relative flex h-20 flex-col justify-between bg-[#B8C2C1] p-4 text-black md:z-10 md:col-start-4 md:row-span-3 md:row-start-3 md:mb-1 md:h-auto md:justify-start md:gap-2.5 md:px-2.5 md:py-3 lg:gap-3 lg:px-4 lg:py-3.5"
+            >
+              <h3
+                class="font-['Anton'] text-[26px] leading-none uppercase md:text-2xl lg:text-[40px]"
+              >
+                Kobe
+              </h3>
+              <p
+                class="font-['IBM'] text-xs leading-none md:text-[11px] lg:text-sm"
+              >
+                <time datetime="18:15">18:15</time> –
+                <time datetime="19:00">19:00</time>
+              </p>
+              <p
+                class="absolute top-4 right-3 font-['IBM'] text-[9px] leading-none tracking-[0.06em] uppercase md:sr-only"
+              >
+                Underground
+              </p>
+            </article>
+            <article
+              class="relative flex h-20 flex-col justify-between bg-[#CEFF30] p-4 text-black md:z-10 md:col-start-2 md:row-span-4 md:row-start-5 md:mb-1 md:h-auto md:justify-start md:gap-2.5 md:px-2.5 md:py-3 lg:gap-3 lg:px-4 lg:py-3.5"
+            >
+              <h3
+                class="font-['Anton'] text-[26px] leading-none uppercase md:text-2xl lg:text-[40px]"
+              >
+                Lyra
+              </h3>
+              <p
+                class="font-['IBM'] text-xs leading-none md:text-[11px] lg:text-sm"
+              >
+                <time datetime="18:45">18:45</time> –
+                <time datetime="19:45">19:45</time>
+              </p>
+              <p
+                class="absolute top-4 right-3 font-['IBM'] text-[9px] leading-none tracking-[0.06em] uppercase md:sr-only"
+              >
+                Mainstage
+              </p>
+            </article>
+            <article
+              class="relative flex h-20 flex-col justify-between bg-[#F3F3ED] p-4 text-black md:z-10 md:col-start-3 md:row-span-5 md:row-start-5 md:mb-1 md:h-auto md:justify-start md:gap-2.5 md:px-2.5 md:py-3 lg:gap-3 lg:px-4 lg:py-3.5"
+            >
+              <h3
+                class="font-['Anton'] text-[26px] leading-none uppercase md:text-2xl lg:text-[40px]"
+              >
+                Zena
+              </h3>
+              <p
+                class="font-['IBM'] text-xs leading-none md:text-[11px] lg:text-sm"
+              >
+                <time datetime="18:45">18:45</time> –
+                <time datetime="20:00">20:00</time>
+              </p>
+              <p
+                class="absolute top-4 right-3 font-['IBM'] text-[9px] leading-none tracking-[0.06em] uppercase md:sr-only"
+              >
+                Warehouse
+              </p>
+            </article>
+            <article
+              class="relative flex h-20 flex-col justify-between bg-[#B8C2C1] p-4 text-black md:z-10 md:col-start-4 md:row-span-4 md:row-start-6 md:mb-1 md:h-auto md:justify-start md:gap-2.5 md:px-2.5 md:py-3 lg:gap-3 lg:px-4 lg:py-3.5"
+            >
+              <h3
+                class="font-['Anton'] text-[26px] leading-none uppercase md:text-2xl lg:text-[40px]"
+              >
+                Sira
+              </h3>
+              <p
+                class="font-['IBM'] text-xs leading-none md:text-[11px] lg:text-sm"
+              >
+                <time datetime="19:00">19:00</time> –
+                <time datetime="20:00">20:00</time>
+              </p>
+              <p
+                class="absolute top-4 right-3 font-['IBM'] text-[9px] leading-none tracking-[0.06em] uppercase md:sr-only"
+              >
+                Underground
+              </p>
+            </article>
+            <article
+              class="relative flex h-20 flex-col justify-between bg-[#CEFF30] p-4 text-black md:z-10 md:col-start-2 md:row-span-3 md:row-start-9 md:mb-1 md:h-auto md:justify-start md:gap-2.5 md:px-2.5 md:py-3 lg:gap-3 lg:px-4 lg:py-3.5"
+            >
+              <h3
+                class="font-['Anton'] text-[26px] leading-none uppercase md:text-2xl lg:text-[40px]"
+              >
+                Vex
+              </h3>
+              <p
+                class="font-['IBM'] text-xs leading-none md:text-[11px] lg:text-sm"
+              >
+                <time datetime="19:45">19:45</time> –
+                <time datetime="20:30">20:30</time>
+              </p>
+              <p
+                class="absolute top-4 right-3 font-['IBM'] text-[9px] leading-none tracking-[0.06em] uppercase md:sr-only"
+              >
+                Mainstage
+              </p>
+            </article>
+            <article
+              class="relative flex h-20 flex-col justify-between bg-[#F3F3ED] p-4 text-black md:z-10 md:col-start-3 md:row-span-4 md:row-start-10 md:mb-1 md:h-auto md:justify-start md:gap-2.5 md:px-2.5 md:py-3 lg:gap-3 lg:px-4 lg:py-3.5"
+            >
+              <h3
+                class="font-['Anton'] text-[26px] leading-none uppercase md:text-2xl lg:text-[40px]"
+              >
+                Aero
+              </h3>
+              <p
+                class="font-['IBM'] text-xs leading-none md:text-[11px] lg:text-sm"
+              >
+                <time datetime="20:00">20:00</time> –
+                <time datetime="21:00">21:00</time>
+              </p>
+              <p
+                class="absolute top-4 right-3 font-['IBM'] text-[9px] leading-none tracking-[0.06em] uppercase md:sr-only"
+              >
+                Warehouse
+              </p>
+            </article>
+            <article
+              class="relative flex h-20 flex-col justify-between bg-[#B8C2C1] p-4 text-black md:z-10 md:col-start-4 md:row-span-3 md:row-start-11 md:mb-1 md:h-auto md:justify-start md:gap-2.5 md:px-2.5 md:py-3 lg:gap-3 lg:px-4 lg:py-3.5"
+            >
+              <h3
+                class="font-['Anton'] text-[26px] leading-none uppercase md:text-2xl lg:text-[40px]"
+              >
+                Rune
+              </h3>
+              <p
+                class="font-['IBM'] text-xs leading-none md:text-[11px] lg:text-sm"
+              >
+                <time datetime="20:15">20:15</time> –
+                <time datetime="21:00">21:00</time>
+              </p>
+              <p
+                class="absolute top-4 right-3 font-['IBM'] text-[9px] leading-none tracking-[0.06em] uppercase md:sr-only"
+              >
+                Underground
+              </p>
+            </article>
+            <article
+              class="relative flex h-20 flex-col justify-between bg-[#CEFF30] p-4 text-black md:z-10 md:col-start-2 md:row-span-6 md:row-start-12 md:mb-1 md:h-auto md:justify-start md:gap-2.5 md:px-2.5 md:py-3 lg:gap-3 lg:px-4 lg:py-3.5"
+            >
+              <h3
+                class="font-['Anton'] text-[26px] leading-none uppercase md:text-2xl lg:text-[40px]"
+              >
+                Nora V
+              </h3>
+              <p
+                class="font-['IBM'] text-xs leading-none md:text-[11px] lg:text-sm"
+              >
+                <time datetime="20:30">20:30</time> –
+                <time datetime="22:00">22:00</time>
+              </p>
+              <p
+                class="absolute top-4 right-3 font-['IBM'] text-[9px] leading-none tracking-[0.06em] uppercase md:sr-only"
+              >
+                Mainstage
+              </p>
+            </article>
+            <article
+              class="relative flex h-20 flex-col justify-between bg-[#F3F3ED] p-4 text-black md:z-10 md:col-start-3 md:row-span-4 md:row-start-14 md:mb-1 md:h-auto md:justify-start md:gap-2.5 md:px-2.5 md:py-3 lg:gap-3 lg:px-4 lg:py-3.5"
+            >
+              <h3
+                class="font-['Anton'] text-[26px] leading-none uppercase md:text-2xl lg:text-[40px]"
+              >
+                Mika
+              </h3>
+              <p
+                class="font-['IBM'] text-xs leading-none md:text-[11px] lg:text-sm"
+              >
+                <time datetime="21:00">21:00</time> –
+                <time datetime="22:00">22:00</time>
+              </p>
+              <p
+                class="absolute top-4 right-3 font-['IBM'] text-[9px] leading-none tracking-[0.06em] uppercase md:sr-only"
+              >
+                Warehouse
+              </p>
+            </article>
+            <article
+              class="relative flex h-20 flex-col justify-between bg-[#B8C2C1] p-4 text-black md:z-10 md:col-start-4 md:row-span-4 md:row-start-14 md:mb-1 md:h-auto md:justify-start md:gap-2.5 md:px-2.5 md:py-3 lg:gap-3 lg:px-4 lg:py-3.5"
+            >
+              <h3
+                class="font-['Anton'] text-[26px] leading-none uppercase md:text-2xl lg:text-[40px]"
+              >
+                Echo
+              </h3>
+              <p
+                class="font-['IBM'] text-xs leading-none md:text-[11px] lg:text-sm"
+              >
+                <time datetime="21:00">21:00</time> –
+                <time datetime="22:00">22:00</time>
+              </p>
+              <p
+                class="absolute top-4 right-3 font-['IBM'] text-[9px] leading-none tracking-[0.06em] uppercase md:sr-only"
+              >
+                Underground
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <!-- 04 Tickets -->
+        <section
+          id="tickets"
+          aria-labelledby="tickets-titel"
+          class="relative px-5 pb-20 md:px-10 md:pb-[61px] lg:px-[5cqw] lg:pb-[114px]"
+        >
+          <aside
+            aria-label="Uitleg bij Tickets"
+            class="absolute top-0 right-[calc(100%+2vw)] hidden h-full w-[20.9vw] bg-[#E8E8E3] text-[#111211] min-[1500px]:block"
+          >
+            <div
+              class="sticky top-0 flex h-full max-h-screen flex-col px-[2vw] pt-[2.2vw] pb-[1.6vw]"
+            >
+              <p
+                class="flex items-center gap-[0.6vw] font-['Anton'] text-[2vw] leading-none tracking-[-0.02em] uppercase"
+              >
+                <img
+                  src="./assets/icons/mark.svg"
+                  alt=""
+                  class="h-[1.7vw] w-[2.1vw] brightness-0"
+                />Nightshift
+              </p>
+              <p
+                class="mt-[8vw] self-start bg-[#CEFF30] px-[0.6vw] py-[0.35vw] font-['IBM'] text-[0.85vw] leading-none"
+              >
+                04 / 05
+              </p>
+              <p
+                class="mt-[1.5vw] font-['Anton'] text-[3.9vw] leading-none tracking-[-0.02em] uppercase"
+              >
+                Tickets
+              </p>
+              <p
+                class="mt-[1.8vw] max-w-[16.5vw] text-[1.2vw] leading-[1.4] font-medium"
+              >
+                De drie kaarten verschillen in hoogte. De scheurlijnen liggen op
+                één lijn.
+              </p>
+              <p
+                class="mt-auto font-['IBM'] text-[0.75vw] leading-none tracking-[0.08em] uppercase"
+              >
+                Desktop
+              </p>
+              <p aria-hidden="true" class="mt-[1.2vw] flex gap-[0.4vw]">
+                <span class="h-[3px] w-[2.7vw] bg-[#111211]"></span
+                ><span class="h-[3px] w-[2.7vw] bg-[#111211]"></span
+                ><span class="h-[3px] w-[2.7vw] bg-[#111211]"></span
+                ><span class="h-[3px] w-[2.7vw] bg-[#111211]"></span
+                ><span class="h-[3px] w-[2.7vw] bg-[#111211]/15"></span>
+              </p>
+            </div>
+          </aside>
+          <header
+            class="flex items-end justify-between border-t border-[#F3F3ED]/25 pt-10 md:pt-[38px] lg:pt-[62px]"
+          >
+            <div>
+              <p
+                class="font-['IBM'] text-[11px] leading-none text-[#CEFF30] md:text-[13px] lg:text-sm"
+              >
+                [ 03 / 03 ]
+              </p>
+              <h2
+                id="tickets-titel"
+                class="mt-3.5 font-['Anton'] text-[56px] leading-[0.95] tracking-[-0.035em] uppercase md:tracking-[-0.02em] md:text-[69px] lg:mt-4 lg:text-[129px]"
+              >
+                Tickets
+              </h2>
+            </div>
+            <p
+              class="pb-1.5 text-right font-['IBM'] text-[10px] leading-[1.7] tracking-[0.04em] uppercase md:text-[13px] lg:-mb-1 lg:pb-0 lg:text-sm"
+            >
+              Prijzen incl. btw<br />18+
+            </p>
+          </header>
+
+          <ul
+            class="mt-9 grid items-end gap-6 md:mt-[49px] md:grid-cols-2 lg:mt-[52px] lg:grid-cols-3"
+          >
+            <li>
+              <article
+                class="relative bg-[#222321] pt-[26px] pb-6 lg:pt-[30px] lg:pb-[29px]"
+              >
+                <div class="px-6 lg:px-[29px]">
+                  <h3
+                    class="font-['Anton'] text-4xl leading-none uppercase lg:text-[44px]"
+                  >
+                    Early bird
+                  </h3>
+                  <p
+                    class="mt-[23px] flex items-start gap-1.5 font-['Anton'] text-[72px] leading-none lg:mt-[22px] lg:text-[94px]"
+                  >
+                    <span class="mt-1.5 text-[28px] lg:mt-1">€</span>39
+                  </p>
+                  <ul
+                    class="mt-8 space-y-4 text-base leading-none font-medium lg:mt-7 lg:space-y-[18px] lg:text-lg"
+                  >
+                    <li class="flex items-center gap-2">
+                      <img
+                        src="./assets/icons/check.svg"
+                        alt=""
+                        class="size-3.5 invert"
+                      />Toegang tot alle podia
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <img
+                        src="./assets/icons/check.svg"
+                        alt=""
+                        class="size-3.5 invert"
+                      />Gratis oordoppen
+                    </li>
+                  </ul>
+                </div>
+                <div class="relative mt-[33px] px-6 lg:mt-[38px] lg:px-[29px]">
+                  <span
+                    class="absolute top-0 left-0 size-6 -translate-1/2 rounded-full bg-[#0C0D0C]"
+                  ></span>
+                  <span
+                    class="absolute top-0 right-0 size-6 translate-x-1/2 -translate-y-1/2 rounded-full bg-[#0C0D0C]"
+                  ></span>
+                  <a
+                    href="#tickets"
+                    class="flex items-center justify-between border-t border-dashed border-[#F3F3ED]/40 pt-[21px] font-['IBM'] text-sm leading-none uppercase lg:pt-[22px]"
+                  >
+                    Kies ticket
+                    <img
+                      src="./assets/icons/up-right.svg"
+                      alt=""
+                      class="size-[18px] invert"
+                    />
+                  </a>
+                  <img
+                    src="./assets/icons/barcode.svg"
+                    alt=""
+                    class="mt-[17px] h-6 w-full invert"
+                  />
+                </div>
+              </article>
+            </li>
+            <li>
+              <article
+                class="relative bg-[#CEFF30] pt-[26px] pb-6 text-black lg:pt-[49px] lg:pb-[29px]"
+              >
+                <p
+                  class="absolute -top-3.5 right-5 rotate-3 border border-[#CEFF30] bg-black px-4 py-2 font-['IBM'] text-[11px] leading-none tracking-[0.04em] text-[#CEFF30] uppercase outline-1 outline-black"
+                >
+                  Meest gekozen
+                </p>
+                <div class="px-6 lg:px-[29px]">
+                  <h3
+                    class="font-['Anton'] text-4xl leading-none uppercase lg:text-[44px]"
+                  >
+                    Regular
+                  </h3>
+                  <p
+                    class="mt-[23px] flex items-start gap-1.5 font-['Anton'] text-[72px] leading-none lg:mt-[22px] lg:text-[94px]"
+                  >
+                    <span class="mt-1.5 text-[28px] lg:mt-1">€</span>55
+                  </p>
+                  <ul
+                    class="mt-8 space-y-4 text-base leading-none font-medium lg:mt-7 lg:space-y-[18px] lg:text-lg"
+                  >
+                    <li class="flex items-center gap-2">
+                      <img
+                        src="./assets/icons/check.svg"
+                        alt=""
+                        class="size-3.5"
+                      />Toegang tot alle podia
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <img
+                        src="./assets/icons/check.svg"
+                        alt=""
+                        class="size-3.5"
+                      />Gratis oordoppen
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <img
+                        src="./assets/icons/check.svg"
+                        alt=""
+                        class="size-3.5"
+                      />Persoonlijke locker
+                    </li>
+                  </ul>
+                </div>
+                <div class="relative mt-[33px] px-6 lg:mt-[38px] lg:px-[29px]">
+                  <span
+                    class="absolute top-0 left-0 size-6 -translate-1/2 rounded-full bg-[#0C0D0C]"
+                  ></span>
+                  <span
+                    class="absolute top-0 right-0 size-6 translate-x-1/2 -translate-y-1/2 rounded-full bg-[#0C0D0C]"
+                  ></span>
+                  <a
+                    href="#tickets"
+                    class="flex items-center justify-between border-t border-dashed border-black/50 pt-[21px] font-['IBM'] text-sm leading-none uppercase lg:pt-[22px]"
+                  >
+                    Kies ticket
+                    <img
+                      src="./assets/icons/up-right.svg"
+                      alt=""
+                      class="size-[18px]"
+                    />
+                  </a>
+                  <img
+                    src="./assets/icons/barcode.svg"
+                    alt=""
+                    class="mt-[17px] h-6 w-full"
+                  />
+                </div>
+              </article>
+            </li>
+            <li class="md:col-span-2 lg:col-span-1">
+              <article
+                class="relative bg-[#222321] pt-[26px] pb-6 lg:pt-[30px] lg:pb-[29px]"
+              >
+                <div class="px-6 lg:px-[29px]">
+                  <h3
+                    class="font-['Anton'] text-4xl leading-none uppercase lg:text-[44px]"
+                  >
+                    Backstage
+                  </h3>
+                  <p
+                    class="mt-[23px] flex items-start gap-1.5 font-['Anton'] text-[72px] leading-none lg:mt-[22px] lg:text-[94px]"
+                  >
+                    <span class="mt-1.5 text-[28px] lg:mt-1">€</span>89
+                  </p>
+                  <ul
+                    class="mt-8 space-y-4 text-base leading-none font-medium lg:mt-7 lg:space-y-[18px] lg:text-lg"
+                  >
+                    <li class="flex items-center gap-2">
+                      <img
+                        src="./assets/icons/check.svg"
+                        alt=""
+                        class="size-3.5 invert"
+                      />Alles van Regular
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <img
+                        src="./assets/icons/check.svg"
+                        alt=""
+                        class="size-3.5 invert"
+                      />Backstagebar
+                    </li>
+                    <li class="flex items-center gap-2">
+                      <img
+                        src="./assets/icons/check.svg"
+                        alt=""
+                        class="size-3.5 invert"
+                      />Aparte ingang
+                    </li>
+                  </ul>
+                </div>
+                <div class="relative mt-[33px] px-6 lg:mt-[38px] lg:px-[29px]">
+                  <span
+                    class="absolute top-0 left-0 size-6 -translate-1/2 rounded-full bg-[#0C0D0C]"
+                  ></span>
+                  <span
+                    class="absolute top-0 right-0 size-6 translate-x-1/2 -translate-y-1/2 rounded-full bg-[#0C0D0C]"
+                  ></span>
+                  <a
+                    href="#tickets"
+                    class="flex items-center justify-between border-t border-dashed border-[#F3F3ED]/40 pt-[21px] font-['IBM'] text-sm leading-none uppercase lg:pt-[22px]"
+                  >
+                    Kies ticket
+                    <img
+                      src="./assets/icons/up-right.svg"
+                      alt=""
+                      class="size-[18px] invert"
+                    />
+                  </a>
+                  <img
+                    src="./assets/icons/barcode.svg"
+                    alt=""
+                    class="mt-[17px] h-6 w-full invert"
+                  />
+                </div>
+              </article>
+            </li>
+          </ul>
+        </section>
+      </main>
+
+      <!-- 04 Footer -->
+      <footer id="info" class="relative">
+        <aside
+          aria-label="Uitleg bij Footer"
+          class="absolute top-0 right-[calc(100%+2vw)] hidden h-full w-[20.9vw] bg-[#E8E8E3] text-[#111211] min-[1500px]:block"
+        >
+          <div
+            class="sticky top-0 flex h-full max-h-screen flex-col px-[2vw] pt-[2.2vw] pb-[1.6vw]"
+          >
+            <p
+              class="flex items-center gap-[0.6vw] font-['Anton'] text-[2vw] leading-none tracking-[-0.02em] uppercase"
+            >
+              <img
+                src="./assets/icons/mark.svg"
+                alt=""
+                class="h-[1.7vw] w-[2.1vw] brightness-0"
+              />Nightshift
+            </p>
+            <p
+              class="mt-[8vw] self-start bg-[#CEFF30] px-[0.6vw] py-[0.35vw] font-['IBM'] text-[0.85vw] leading-none"
+            >
+              05 / 05
+            </p>
+            <p
+              class="mt-[1.5vw] font-['Anton'] text-[3.9vw] leading-none tracking-[-0.02em] uppercase"
+            >
+              Footer
+            </p>
+            <p
+              class="mt-[1.8vw] max-w-[16.5vw] text-[1.2vw] leading-[1.4] font-medium"
+            >
+              De drie kolommen staan boven een woordmerk dat onderaan buiten
+              beeld valt.
+            </p>
+            <p
+              class="mt-auto font-['IBM'] text-[0.75vw] leading-none tracking-[0.08em] uppercase"
+            >
+              Desktop
+            </p>
+            <p aria-hidden="true" class="mt-[1.2vw] flex gap-[0.4vw]">
+              <span class="h-[3px] w-[2.7vw] bg-[#111211]"></span
+              ><span class="h-[3px] w-[2.7vw] bg-[#111211]"></span
+              ><span class="h-[3px] w-[2.7vw] bg-[#111211]"></span
+              ><span class="h-[3px] w-[2.7vw] bg-[#111211]"></span
+              ><span class="h-[3px] w-[2.7vw] bg-[#111211]"></span>
+            </p>
+          </div>
+        </aside>
+        <div
+          class="overflow-hidden bg-[#CEFF30] px-5 pt-[42px] text-black md:px-10 md:pt-[41px] lg:px-[5cqw] lg:pt-[72px]"
+        >
+          <div
+            class="grid gap-10 md:grid-cols-2 md:gap-x-6 md:gap-y-9 lg:grid-cols-[405fr_318fr_573fr] lg:gap-x-0"
+          >
+            <address
+              class="font-['IBM'] text-[11px] leading-6 tracking-[0.05em] uppercase not-italic md:text-[13px] md:leading-7 md:tracking-[0.04em]"
+            >
+              <strong
+                class="mb-4 block font-['Anton'] text-[30px] leading-none font-normal tracking-normal lg:mb-4"
+                >De Loods</strong
+              >
+              Gent, België<br />
+              <time datetime="2027-03-20">Za 20 maart 2027</time><br />
+              18:00 – 22:00 CET
+            </address>
+
+            <ul
+              class="space-y-3.5 font-['IBM'] text-sm leading-none uppercase md:pt-1 lg:pt-2"
+            >
+              <li>
+                <a href="#line-up" class="underline-offset-4 hover:underline"
+                  >Line-up ↗</a
+                >
+              </li>
+              <li>
+                <a href="#timetable" class="underline-offset-4 hover:underline"
+                  >Timetable ↗</a
+                >
+              </li>
+              <li>
+                <a href="#tickets" class="underline-offset-4 hover:underline"
+                  >Tickets ↗</a
+                >
+              </li>
+            </ul>
+
+            <form class="md:col-span-2 lg:col-span-1">
+              <h2 class="font-['Anton'] text-[30px] leading-none uppercase">
+                Blijf op de hoogte
+              </h2>
+              <div class="mt-6 flex items-center border-b-2 border-black pb-3">
+                <label for="email" class="sr-only">Je e-mailadres</label>
+                <input
+                  id="email"
+                  type="email"
+                  placeholder="Je e-mailadres"
+                  autocomplete="email"
+                  class="w-full bg-transparent text-lg leading-none outline-none placeholder:text-black/55"
+                />
+                <button
+                  type="button"
+                  aria-label="Inschrijven"
+                  class="shrink-0 transition-transform hover:translate-x-0.5 hover:-translate-y-0.5"
+                >
+                  <img
+                    src="./assets/icons/up-right.svg"
+                    alt=""
+                    class="size-[22px]"
+                  />
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <div
+            class="mt-10 flex items-center justify-between border-t border-black/60 pt-5 font-['IBM'] text-[9px] leading-none tracking-[0.06em] uppercase md:text-[11px] lg:mt-[42px] lg:pt-5"
+          >
+            <p>© Nightshift 2027</p>
+            <a href="#top" class="underline-offset-4 hover:underline"
+              >Terug naar boven ↑</a
+            >
+          </div>
+
+          <p
+            aria-hidden="true"
+            class="mt-3 -ml-[0.7cqw] h-[17cqw] font-['Anton'] text-[calc((100cqw-40px)*0.254)] leading-none md:text-[calc((100cqw-80px)*0.2545)] lg:text-[22.8cqw] tracking-[-0.012em] whitespace-nowrap uppercase md:mt-4 md:h-[18cqw] lg:mt-[2.05cqw]"
+          >
+            Nightshift
+          </p>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
