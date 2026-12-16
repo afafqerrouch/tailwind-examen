@@ -1,27 +1,24 @@
 <!doctype html>
-<html lang="nl" class="scroll-smooth">
+<html lang="nl" class="scroll-smooth min-[1500px]:h-screen min-[1500px]:overflow-hidden">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>NIGHTSHIFT Festival</title>
     <link rel="stylesheet" href="./style.css" />
   </head>
-  <body
-    id="top"
-    class="overflow-x-clip bg-[#0C0D0C] font-['Space'] text-[#F3F3ED] antialiased min-[1500px]:bg-[#E8E8E3] min-[1500px]:bg-[radial-gradient(#CBCBC5_1px,transparent_1.5px)] min-[1500px]:bg-size-[0.83vw_0.83vw]"
-  >
+  <body class="overflow-x-clip bg-[#0C0D0C] font-['Space'] text-[#F3F3ED] antialiased min-[1500px]:bg-[#E8E8E3] min-[1500px]:bg-[radial-gradient(#CBCBC5_1px,transparent_1.5px)] min-[1500px]:bg-size-[0.83vw_0.83vw] min-[1500px]:bg-fixed min-[1500px]:h-screen min-[1500px]:overflow-x-hidden min-[1500px]:overflow-y-auto min-[1500px]:scroll-smooth min-[1500px]:perspective-[100px] min-[1500px]:perspective-origin-top-left">
     <!-- Paginakader: vanaf 1500 px staat links de uitleg uit de ontwerpdemo -->
-    <div
-      class="relative bg-[#0C0D0C] @container min-[1500px]:mt-10 min-[1500px]:mr-[4.2vw] min-[1500px]:ml-[22.9vw] min-[1500px]:shadow-[0_0_40px_rgba(0,0,0,0.25)]"
+    <div>
+    <div id="top" class="relative bg-[#0C0D0C] @container min-[1500px]:sticky min-[1500px]:top-[calc(100vh-93.4394vw-2933.64px)] min-[1500px]:mr-[4.2vw] min-[1500px]:ml-[22.9vw] min-[1500px]:overflow-y-clip"
     >
       <p
-        class="absolute inset-x-0 -top-7 hidden justify-between font-['IBM'] text-[0.85vw] leading-none tracking-[0.08em] text-[#111211] uppercase min-[1500px]:flex"
+        class="sticky top-0 z-40 hidden h-10 items-center justify-between bg-[#E8E8E3] bg-[radial-gradient(#CBCBC5_1px,transparent_1.5px)] bg-size-[0.83vw_0.83vw] bg-fixed font-['IBM'] text-[0.85vw] leading-none tracking-[0.08em] text-[#111211] uppercase min-[1500px]:flex"
       >
         <span>● Desktop</span><span>1440 px</span>
       </p>
 
       <!-- 01 Navigatie -->
-      <header class="px-5 md:px-10 lg:px-[5cqw]">
+      <header class="px-[5cqw]">
         <nav
           aria-label="Hoofdnavigatie"
           class="flex h-[67px] items-center justify-between border-b border-[#F3F3ED]/25 md:h-[78px] lg:h-[85px]"
@@ -79,7 +76,7 @@
         <section aria-labelledby="hero-titel" class="relative">
           <aside
             aria-label="Uitleg bij Hero"
-            class="absolute top-0 right-[calc(100%+2vw)] hidden h-full w-[20.9vw] bg-[#E8E8E3] text-[#111211] min-[1500px]:block min-[1500px]:-top-[125px] min-[1500px]:h-[calc(100%+125px)]"
+            class="absolute -top-[calc(100vh+125px)] right-[calc(100%+2vw)] hidden h-[calc(100%+200vh+125px)] w-[20.9vw] bg-[#E8E8E3] text-[#111211] [clip-path:inset(100vh_0)] min-[1500px]:block"
           >
             <div
               class="sticky top-0 flex h-full max-h-screen flex-col px-[2vw] pt-[2.2vw] pb-[1.6vw]"
@@ -295,11 +292,11 @@
         <section
           id="line-up"
           aria-labelledby="line-up-titel"
-          class="relative px-5 pt-12 pb-16 md:px-10 md:pt-[48px] md:pb-[66px] lg:px-[5cqw] lg:pt-[77px] lg:pb-[115px]"
+          class="min-[1500px]:scroll-mt-10 relative px-[5cqw] pt-12 pb-[62px] md:pt-[48px] md:pb-[63px] lg:pt-[77px] lg:pb-[115px]"
         >
           <aside
             aria-label="Uitleg bij Line-up"
-            class="absolute top-0 right-[calc(100%+2vw)] hidden h-full w-[20.9vw] bg-[#E8E8E3] text-[#111211] min-[1500px]:block"
+            class="absolute -top-[100vh] right-[calc(100%+2vw)] hidden h-[calc(100%+200vh)] w-[20.9vw] bg-[#E8E8E3] text-[#111211] [clip-path:inset(100vh_0)] min-[1500px]:block"
           >
             <div
               class="sticky top-0 flex h-full max-h-screen flex-col px-[2vw] pt-[2.2vw] pb-[1.6vw]"
@@ -820,11 +817,11 @@
         <section
           id="timetable"
           aria-labelledby="timetable-titel"
-          class="relative px-5 pb-16 md:px-10 md:pb-[63px] lg:px-[5cqw] lg:pb-[118px]"
+          class="min-[1500px]:scroll-mt-10 relative px-[5cqw] pb-16 md:pb-[60px] lg:pb-[118px]"
         >
           <aside
             aria-label="Uitleg bij Timetable"
-            class="absolute top-0 right-[calc(100%+2vw)] hidden h-full w-[20.9vw] bg-[#E8E8E3] text-[#111211] min-[1500px]:block"
+            class="absolute -top-[100vh] right-[calc(100%+2vw)] hidden h-[calc(100%+200vh)] w-[20.9vw] bg-[#E8E8E3] text-[#111211] [clip-path:inset(100vh_0)] min-[1500px]:block"
           >
             <div
               class="sticky top-0 flex h-full max-h-screen flex-col px-[2vw] pt-[2.2vw] pb-[1.6vw]"
@@ -893,26 +890,26 @@
           </header>
 
           <div
-            class="relative mt-[26px] flex flex-col gap-2 md:mt-9 md:grid md:grid-cols-[58px_repeat(3,1fr)] md:grid-rows-[67px_repeat(16,46px)] md:gap-x-2 md:gap-y-0 md:pr-1 lg:mt-10 lg:grid-cols-[84px_repeat(3,1fr)] lg:grid-rows-[84px_repeat(16,52px)]"
+            class="relative mt-[25px] flex flex-col gap-2 md:mt-[38px] md:grid md:grid-cols-[58px_repeat(3,1fr)] md:grid-rows-[67px_repeat(16,46px)] md:gap-x-2 md:gap-y-0 md:pr-1 lg:mt-10 lg:grid-cols-[84px_repeat(3,1fr)] lg:grid-rows-[84px_repeat(16,52px)]"
           >
             <!-- Podiumkoppen: blijven bovenaan staan tijdens het scrollen -->
             <p
-              class="hidden bg-[#0C0D0C] font-['IBM'] text-[9px] text-[#CEFF30] uppercase md:sticky md:top-0 md:z-30 md:col-start-1 md:row-start-1 md:row-end-[-1] md:-mr-2 md:flex md:h-[59px] md:items-center md:self-start md:pt-1 lg:h-[76px] lg:pt-0 lg:text-[11px]"
+              class="hidden bg-[#0C0D0C] font-['IBM'] text-[9px] text-[#CEFF30] uppercase md:sticky md:max-[1499px]:top-0 min-[1500px]:top-10 md:z-30 md:col-start-1 md:row-start-1 md:row-end-[-1] md:-mr-2 md:flex md:h-[59px] md:items-center md:self-start md:pt-1 lg:h-[76px] lg:pt-0 lg:text-[11px]"
             >
               CET
             </p>
             <h3
-              class="hidden border-t border-[#F3F3ED]/35 bg-[#0C0D0C] font-['Anton'] text-xl leading-none uppercase md:sticky md:top-0 md:z-30 md:col-start-2 md:row-start-1 md:row-end-[-1] md:flex md:h-[67px] md:items-center md:self-start md:pb-4 lg:h-[84px] lg:pb-3 lg:text-[34px]"
+              class="hidden border-t border-[#F3F3ED]/35 bg-[#0C0D0C] font-['Anton'] text-xl leading-none uppercase md:sticky md:max-[1499px]:top-0 min-[1500px]:top-10 md:z-30 md:col-start-2 md:row-start-1 md:row-end-[-1] md:flex md:h-[67px] md:items-center md:self-start md:pb-4 lg:h-[84px] lg:pb-3 lg:text-[34px]"
             >
               Mainstage
             </h3>
             <h3
-              class="hidden border-t border-[#F3F3ED]/35 bg-[#0C0D0C] font-['Anton'] text-xl leading-none uppercase md:sticky md:top-0 md:z-30 md:col-start-3 md:row-start-1 md:row-end-[-1] md:flex md:h-[67px] md:items-center md:self-start md:pb-4 lg:h-[84px] lg:pb-3 lg:text-[34px]"
+              class="hidden border-t border-[#F3F3ED]/35 bg-[#0C0D0C] font-['Anton'] text-xl leading-none uppercase md:sticky md:max-[1499px]:top-0 min-[1500px]:top-10 md:z-30 md:col-start-3 md:row-start-1 md:row-end-[-1] md:flex md:h-[67px] md:items-center md:self-start md:pb-4 lg:h-[84px] lg:pb-3 lg:text-[34px]"
             >
               Warehouse
             </h3>
             <h3
-              class="hidden border-t border-[#F3F3ED]/35 bg-[#0C0D0C] font-['Anton'] text-xl leading-none uppercase md:sticky md:top-0 md:z-30 md:col-start-4 md:row-start-1 md:row-end-[-1] md:flex md:h-[67px] md:items-center md:self-start md:pb-4 lg:h-[84px] lg:pb-3 lg:text-[34px]"
+              class="hidden border-t border-[#F3F3ED]/35 bg-[#0C0D0C] font-['Anton'] text-xl leading-none uppercase md:sticky md:max-[1499px]:top-0 min-[1500px]:top-10 md:z-30 md:col-start-4 md:row-start-1 md:row-end-[-1] md:flex md:h-[67px] md:items-center md:self-start md:pb-4 lg:h-[84px] lg:pb-3 lg:text-[34px]"
             >
               Underground
             </h3>
@@ -1287,11 +1284,11 @@
         <section
           id="tickets"
           aria-labelledby="tickets-titel"
-          class="relative px-5 pb-20 md:px-10 md:pb-[61px] lg:px-[5cqw] lg:pb-[114px]"
+          class="min-[1500px]:scroll-mt-10 relative px-[5cqw] pb-20 md:pb-[62px] lg:pb-[114px]"
         >
           <aside
             aria-label="Uitleg bij Tickets"
-            class="absolute top-0 right-[calc(100%+2vw)] hidden h-full w-[20.9vw] bg-[#E8E8E3] text-[#111211] min-[1500px]:block"
+            class="absolute -top-[100vh] right-[calc(100%+2vw)] hidden h-[calc(100%+200vh)] w-[20.9vw] bg-[#E8E8E3] text-[#111211] [clip-path:inset(100vh_0)] min-[1500px]:block"
           >
             <div
               class="sticky top-0 flex h-full max-h-screen flex-col px-[2vw] pt-[2.2vw] pb-[1.6vw]"
@@ -1359,7 +1356,7 @@
           </header>
 
           <ul
-            class="mt-9 grid items-end gap-6 md:mt-[49px] md:grid-cols-2 lg:mt-[52px] lg:grid-cols-3"
+            class="mt-[35px] grid items-end gap-6 md:mt-[49px] md:grid-cols-2 lg:mt-[52px] lg:grid-cols-3"
           >
             <li>
               <article
@@ -1395,7 +1392,7 @@
                     </li>
                   </ul>
                 </div>
-                <div class="relative mt-[33px] px-6 lg:mt-[38px] lg:px-[29px]">
+                <div class="relative mt-8 px-6 lg:mt-[38px] lg:px-[29px]">
                   <span
                     class="absolute top-0 left-0 size-6 -translate-1/2 rounded-full bg-[#0C0D0C]"
                   ></span>
@@ -1416,7 +1413,7 @@
                   <img
                     src="./assets/icons/barcode.svg"
                     alt=""
-                    class="mt-[17px] h-6 w-full invert"
+                    class="mt-4 h-6 w-full invert lg:mt-[17px]"
                   />
                 </div>
               </article>
@@ -1467,7 +1464,7 @@
                     </li>
                   </ul>
                 </div>
-                <div class="relative mt-[33px] px-6 lg:mt-[38px] lg:px-[29px]">
+                <div class="relative mt-8 px-6 lg:mt-[38px] lg:px-[29px]">
                   <span
                     class="absolute top-0 left-0 size-6 -translate-1/2 rounded-full bg-[#0C0D0C]"
                   ></span>
@@ -1488,7 +1485,7 @@
                   <img
                     src="./assets/icons/barcode.svg"
                     alt=""
-                    class="mt-[17px] h-6 w-full"
+                    class="mt-4 h-6 w-full lg:mt-[17px]"
                   />
                 </div>
               </article>
@@ -1534,7 +1531,7 @@
                     </li>
                   </ul>
                 </div>
-                <div class="relative mt-[33px] px-6 lg:mt-[38px] lg:px-[29px]">
+                <div class="relative mt-8 px-6 lg:mt-[38px] lg:px-[29px]">
                   <span
                     class="absolute top-0 left-0 size-6 -translate-1/2 rounded-full bg-[#0C0D0C]"
                   ></span>
@@ -1555,7 +1552,7 @@
                   <img
                     src="./assets/icons/barcode.svg"
                     alt=""
-                    class="mt-[17px] h-6 w-full invert"
+                    class="mt-4 h-6 w-full invert lg:mt-[17px]"
                   />
                 </div>
               </article>
@@ -1565,10 +1562,10 @@
       </main>
 
       <!-- 04 Footer -->
-      <footer id="info" class="relative">
+      <footer id="info" class="relative min-[1500px]:scroll-mt-10">
         <aside
           aria-label="Uitleg bij Footer"
-          class="absolute top-0 right-[calc(100%+2vw)] hidden h-full w-[20.9vw] bg-[#E8E8E3] text-[#111211] min-[1500px]:block"
+          class="absolute -top-[160vh] right-[calc(100%+2vw)] z-10 hidden h-[calc(100%+160vh)] w-[20.9vw] bg-[#E8E8E3] text-[#111211] [clip-path:inset(100vh_0_0_0)] min-[1500px]:block"
         >
           <div
             class="sticky top-0 flex h-full max-h-screen flex-col px-[2vw] pt-[2.2vw] pb-[1.6vw]"
@@ -1613,7 +1610,7 @@
           </div>
         </aside>
         <div
-          class="overflow-hidden bg-[#CEFF30] px-5 pt-[42px] text-black md:px-10 md:pt-[41px] lg:px-[5cqw] lg:pt-[72px]"
+          class="overflow-hidden bg-[#CEFF30] px-[5cqw] pt-[42px] text-black md:pt-[41px] lg:pt-[72px]"
         >
           <div
             class="grid gap-10 md:grid-cols-2 md:gap-x-6 md:gap-y-9 lg:grid-cols-[405fr_318fr_573fr] lg:gap-x-0"
@@ -1679,7 +1676,7 @@
           </div>
 
           <div
-            class="mt-10 flex items-center justify-between border-t border-black/60 pt-5 font-['IBM'] text-[9px] leading-none tracking-[0.06em] uppercase md:text-[11px] lg:mt-[42px] lg:pt-5"
+            class="relative z-10 mt-[38px] flex items-center justify-between border-t border-black/60 pt-5 md:mt-10 font-['IBM'] text-[9px] leading-none tracking-[0.06em] uppercase md:text-[11px] lg:mt-[42px] lg:pt-5"
           >
             <p>© Nightshift 2027</p>
             <a href="#top" class="underline-offset-4 hover:underline"
@@ -1689,12 +1686,101 @@
 
           <p
             aria-hidden="true"
-            class="mt-3 -ml-[0.7cqw] h-[17cqw] font-['Anton'] text-[calc((100cqw-40px)*0.254)] leading-none md:text-[calc((100cqw-80px)*0.2545)] lg:text-[22.8cqw] tracking-[-0.012em] whitespace-nowrap uppercase md:mt-4 md:h-[18cqw] lg:mt-[2.05cqw]"
+            class="mt-[9px] -ml-[0.7cqw] h-[18cqw] font-['Anton'] text-[calc((100cqw-40px)*0.254)] leading-none md:text-[calc((100cqw-80px)*0.2545)] lg:text-[22.8cqw] tracking-[-0.012em] whitespace-nowrap uppercase md:mt-4 lg:mt-[2.05cqw]"
           >
             Nightshift
           </p>
         </div>
       </footer>
     </div>
+    <div aria-hidden="true" class="hidden h-[33.334vw] min-[1500px]:block"></div>
+    </div>
+    <!-- Limegroene overgang: een volledig groen scherm tussen desktop en de tweede pagina (alleen vanaf 1500 px) -->
+    <div aria-hidden="true" class="pointer-events-none relative z-50 -mt-[calc(33.334vw+100vh)] -mb-[calc(33.334vw+100vh)] hidden h-[calc(66.668vw+200vh)] origin-top-left skew-x-[71.565deg] min-[1500px]:block">
+      <div class="sticky top-0 -ml-[calc(100vw+300vh)] h-screen w-[calc(100vw+300vh)]">
+        <div class="h-full origin-top-left -skew-x-[71.565deg] bg-[#CEFF30]"></div>
+      </div>
+    </div>
+
+    <!-- Tweede pagina: tablet en smartphone naast elkaar. Dezelfde index.html in twee kaders, geen kopie van de inhoud.
+         De smartphone scrolt sneller dan de tablet (verhouding uit de ontwerpdemo); de uitleg links wisselt mee. -->
+    <div class="transform-3d">
+    <section aria-labelledby="toestellen-titel" class="sticky top-0 hidden text-[#111211] transform-3d min-[1500px]:block">
+      <h2 id="toestellen-titel" class="sr-only">Tablet en smartphone</h2>
+      <div class="transform-3d">
+        <div class="relative flex pb-[50px] transform-3d">
+          <div class="w-[20.9vw] shrink-0"></div>
+          <article class="absolute left-0 w-[20.9vw] bg-[#E8E8E3] -top-[100vh] [clip-path:inset(100vh_0)] h-[calc(300vh+10px)]">
+            <div class="sticky top-0 flex h-screen flex-col px-[2vw] pt-[2.2vw] pb-[1.6vw]">
+              <p class="flex items-center gap-[0.6vw] font-['Anton'] text-[2vw] leading-none tracking-[-0.02em] uppercase"><img src="./assets/icons/mark.svg" alt="" class="h-[1.7vw] w-[2.1vw] brightness-0">Nightshift</p>
+              <p class="mt-[8vw] self-start bg-[#CEFF30] px-[0.6vw] py-[0.35vw] font-['IBM'] text-[0.85vw] leading-none">01 / 05</p>
+              <h3 class="mt-[1.5vw] font-['Anton'] text-[3.9vw] leading-none tracking-[-0.02em] uppercase">Hero</h3>
+              <p class="mt-[1.8vw] max-w-[16.5vw] text-[1.2vw] leading-[1.4] font-medium">Op de smartphone schuift het portret onder de titel. De ticketknop blijft in beeld.</p>
+              <p class="mt-auto font-['IBM'] text-[0.75vw] leading-none tracking-[0.08em] uppercase">Tablet + smartphone</p>
+              <p aria-hidden="true" class="mt-[1.2vw] flex gap-[0.4vw]"><span class="h-[3px] w-[2.7vw] bg-[#111211]"></span><span class="h-[3px] w-[2.7vw] bg-[#111211]/15"></span><span class="h-[3px] w-[2.7vw] bg-[#111211]/15"></span><span class="h-[3px] w-[2.7vw] bg-[#111211]/15"></span><span class="h-[3px] w-[2.7vw] bg-[#111211]/15"></span></p>
+            </div>
+          </article>
+          <article class="absolute left-0 w-[20.9vw] bg-[#E8E8E3] [clip-path:inset(100vh_0)] top-[10px] h-[calc(1113px+100vh)] min-[1700px]:h-[calc(1267px+100vh)] min-[1900px]:h-[calc(1421px+100vh)]">
+            <div class="sticky top-0 flex h-screen flex-col px-[2vw] pt-[2.2vw] pb-[1.6vw]">
+              <p class="flex items-center gap-[0.6vw] font-['Anton'] text-[2vw] leading-none tracking-[-0.02em] uppercase"><img src="./assets/icons/mark.svg" alt="" class="h-[1.7vw] w-[2.1vw] brightness-0">Nightshift</p>
+              <p class="mt-[8vw] self-start bg-[#CEFF30] px-[0.6vw] py-[0.35vw] font-['IBM'] text-[0.85vw] leading-none">02 / 05</p>
+              <h3 class="mt-[1.5vw] font-['Anton'] text-[3.9vw] leading-none tracking-[-0.02em] uppercase">Line-up</h3>
+              <p class="mt-[1.8vw] max-w-[16.5vw] text-[1.2vw] leading-[1.4] font-medium">De vier kolommen worden er twee. Let op de nieuwe volgorde en de brede portretten.</p>
+              <p class="mt-auto font-['IBM'] text-[0.75vw] leading-none tracking-[0.08em] uppercase">Tablet + smartphone</p>
+              <p aria-hidden="true" class="mt-[1.2vw] flex gap-[0.4vw]"><span class="h-[3px] w-[2.7vw] bg-[#111211]"></span><span class="h-[3px] w-[2.7vw] bg-[#111211]"></span><span class="h-[3px] w-[2.7vw] bg-[#111211]/15"></span><span class="h-[3px] w-[2.7vw] bg-[#111211]/15"></span><span class="h-[3px] w-[2.7vw] bg-[#111211]/15"></span></p>
+            </div>
+          </article>
+          <article class="absolute left-0 w-[20.9vw] bg-[#E8E8E3] [clip-path:inset(100vh_0)] top-[calc(1123px-100vh)] h-[calc(826px+200vh)] min-[1700px]:top-[calc(1277px-100vh)] min-[1700px]:h-[calc(930px+200vh)] min-[1900px]:top-[calc(1431px-100vh)] min-[1900px]:h-[calc(1033px+200vh)]">
+            <div class="sticky top-0 flex h-screen flex-col px-[2vw] pt-[2.2vw] pb-[1.6vw]">
+              <p class="flex items-center gap-[0.6vw] font-['Anton'] text-[2vw] leading-none tracking-[-0.02em] uppercase"><img src="./assets/icons/mark.svg" alt="" class="h-[1.7vw] w-[2.1vw] brightness-0">Nightshift</p>
+              <p class="mt-[8vw] self-start bg-[#CEFF30] px-[0.6vw] py-[0.35vw] font-['IBM'] text-[0.85vw] leading-none">03 / 05</p>
+              <h3 class="mt-[1.5vw] font-['Anton'] text-[3.9vw] leading-none tracking-[-0.02em] uppercase">Timetable</h3>
+              <p class="mt-[1.8vw] max-w-[16.5vw] text-[1.2vw] leading-[1.4] font-medium">Op de smartphone staat elke set in één tijdlijn. De kleur en de naam geven het podium aan.</p>
+              <p class="mt-auto font-['IBM'] text-[0.75vw] leading-none tracking-[0.08em] uppercase">Tablet + smartphone</p>
+              <p aria-hidden="true" class="mt-[1.2vw] flex gap-[0.4vw]"><span class="h-[3px] w-[2.7vw] bg-[#111211]"></span><span class="h-[3px] w-[2.7vw] bg-[#111211]"></span><span class="h-[3px] w-[2.7vw] bg-[#111211]"></span><span class="h-[3px] w-[2.7vw] bg-[#111211]/15"></span><span class="h-[3px] w-[2.7vw] bg-[#111211]/15"></span></p>
+            </div>
+          </article>
+          <article class="absolute left-0 w-[20.9vw] bg-[#E8E8E3] [clip-path:inset(100vh_0)] top-[calc(1949px-100vh)] h-[calc(601px+200vh)] min-[1700px]:top-[calc(2207px-100vh)] min-[1700px]:h-[calc(593px+200vh)] min-[1900px]:top-[calc(2464px-100vh)] min-[1900px]:h-[calc(686px+200vh)]">
+            <div class="sticky top-0 flex h-screen flex-col px-[2vw] pt-[2.2vw] pb-[1.6vw]">
+              <p class="flex items-center gap-[0.6vw] font-['Anton'] text-[2vw] leading-none tracking-[-0.02em] uppercase"><img src="./assets/icons/mark.svg" alt="" class="h-[1.7vw] w-[2.1vw] brightness-0">Nightshift</p>
+              <p class="mt-[8vw] self-start bg-[#CEFF30] px-[0.6vw] py-[0.35vw] font-['IBM'] text-[0.85vw] leading-none">04 / 05</p>
+              <h3 class="mt-[1.5vw] font-['Anton'] text-[3.9vw] leading-none tracking-[-0.02em] uppercase">Tickets</h3>
+              <p class="mt-[1.8vw] max-w-[16.5vw] text-[1.2vw] leading-[1.4] font-medium">Op de tablet neemt Backstage de volle rij in. Op de smartphone staan alle tickets onder elkaar.</p>
+              <p class="mt-auto font-['IBM'] text-[0.75vw] leading-none tracking-[0.08em] uppercase">Tablet + smartphone</p>
+              <p aria-hidden="true" class="mt-[1.2vw] flex gap-[0.4vw]"><span class="h-[3px] w-[2.7vw] bg-[#111211]"></span><span class="h-[3px] w-[2.7vw] bg-[#111211]"></span><span class="h-[3px] w-[2.7vw] bg-[#111211]"></span><span class="h-[3px] w-[2.7vw] bg-[#111211]"></span><span class="h-[3px] w-[2.7vw] bg-[#111211]/15"></span></p>
+            </div>
+          </article>
+          <article class="absolute left-0 w-[20.9vw] bg-[#E8E8E3] bottom-0 [clip-path:inset(100vh_0_0_0)] top-[calc(2550px-100vh)] min-[1700px]:top-[calc(2800px-100vh)] min-[1900px]:top-[calc(3150px-100vh)]">
+            <div class="sticky top-0 flex h-screen flex-col px-[2vw] pt-[2.2vw] pb-[1.6vw]">
+              <p class="flex items-center gap-[0.6vw] font-['Anton'] text-[2vw] leading-none tracking-[-0.02em] uppercase"><img src="./assets/icons/mark.svg" alt="" class="h-[1.7vw] w-[2.1vw] brightness-0">Nightshift</p>
+              <p class="mt-[8vw] self-start bg-[#CEFF30] px-[0.6vw] py-[0.35vw] font-['IBM'] text-[0.85vw] leading-none">05 / 05</p>
+              <h3 class="mt-[1.5vw] font-['Anton'] text-[3.9vw] leading-none tracking-[-0.02em] uppercase">Footer</h3>
+              <p class="mt-[1.8vw] max-w-[16.5vw] text-[1.2vw] leading-[1.4] font-medium">Het e-mailveld staat onder de twee kolommen. Op de smartphone komt alles onder elkaar.</p>
+              <p class="mt-auto font-['IBM'] text-[0.75vw] leading-none tracking-[0.08em] uppercase">Tablet + smartphone</p>
+              <p aria-hidden="true" class="mt-[1.2vw] flex gap-[0.4vw]"><span class="h-[3px] w-[2.7vw] bg-[#111211]"></span><span class="h-[3px] w-[2.7vw] bg-[#111211]"></span><span class="h-[3px] w-[2.7vw] bg-[#111211]"></span><span class="h-[3px] w-[2.7vw] bg-[#111211]"></span><span class="h-[3px] w-[2.7vw] bg-[#111211]"></span></p>
+            </div>
+          </article>
+          <div class="flex items-start gap-[4.3vw] pl-[6.2vw] transform-3d">
+            <figure class="transform-3d">
+              <figcaption class="sticky top-0 z-10 flex h-10 items-center justify-between bg-[#E8E8E3] bg-[radial-gradient(#CBCBC5_1px,transparent_1.5px)] bg-size-[0.83vw_0.83vw] bg-fixed font-['IBM'] text-[0.85vw] leading-none tracking-[0.08em] uppercase"><span>● Tablet</span><span>768 px</span></figcaption>
+              <div class="relative h-[3341px] w-[614px] overflow-hidden bg-[#0C0D0C] shadow-[0_0_30px_rgba(0,0,0,0.18)] min-[1700px]:h-[3758px] min-[1700px]:w-[691px] min-[1900px]:h-[4176px] min-[1900px]:w-[768px]">
+                <iframe src="./index.html?weergave=toestel" title="NIGHTSHIFT op tablet, 768 px breed" loading="lazy" class="absolute top-0 left-0 h-[4176px] w-[768px] max-w-none origin-top-left scale-[0.8] min-[1700px]:scale-[0.9] min-[1900px]:scale-100"></iframe>
+              </div>
+            </figure>
+            <figure class="transform-3d">
+              <figcaption class="sticky top-0 z-10 flex h-10 items-center justify-between bg-[#E8E8E3] bg-[radial-gradient(#CBCBC5_1px,transparent_1.5px)] bg-size-[0.83vw_0.83vw] bg-fixed font-['IBM'] text-[0.85vw] leading-none tracking-[0.08em] uppercase"><span>● Smartphone</span><span>390 px</span></figcaption>
+              <div class="relative w-[312px] transform-3d min-[1700px]:w-[351px] min-[1900px]:w-[390px]">
+              <div class="absolute top-[calc(48.567vw+1123.88px)] left-0 h-[4332px] w-[312px] origin-[calc(-31.4vw-614px)_calc(-4097.52px-175.34vw)] translate-z-[27.7px] scale-[0.723] overflow-hidden bg-[#0C0D0C] shadow-[0_0_30px_rgba(0,0,0,0.18)] min-[1700px]:h-[4874px] min-[1700px]:w-[351px] min-[1700px]:origin-[calc(-31.4vw-691px)_calc(-4097.52px-175.34vw)] min-[1900px]:h-[5415px] min-[1900px]:w-[390px] min-[1900px]:origin-[calc(-31.4vw-768px)_calc(-4097.52px-175.34vw)]">
+                  <iframe src="./index.html?weergave=toestel" title="NIGHTSHIFT op smartphone, 390 px breed" loading="lazy" class="absolute top-0 left-0 h-[5415px] w-[390px] max-w-none origin-top-left scale-[0.8] min-[1700px]:scale-[0.9] min-[1900px]:scale-100"></iframe>
+                </div>
+            </div>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div aria-hidden="true" class="hidden h-[33.334vw] min-[1500px]:block"></div>
+    </div>
+
   </body>
 </html>
